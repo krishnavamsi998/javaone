@@ -1,0 +1,14 @@
+1. map.keySet()
+2. returning Object points to same original Object?
+3. Regex
+4. "".startsWith()
+5. int[] arr; arr.clone();
+6. heapifying array, tree traversals, heap data structure
+7. map.keySet(), .valueSet(), .entrySet(). Map.Entry<T, V>. entry.getKey() .getValue()
+8. Sort or find in nearly sorted
+9. bit manupulation and unique duplicate num arrays
+10. square root with precision
+11. Binary Search + (bfs, greedy, two pointer, sliding window, dp)
+12 segment tree, trie, red black tree, avl tree
+13. Adding char + int won't autobox to Character. You need to do (char)('c' + a) to autobox to happen.
+

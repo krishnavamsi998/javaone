@@ -8,6 +8,16 @@ import java.util.HashSet;
 
 /*
 https://www.geeksforgeeks.org/problems/articulation-point-1/1?itm_source=geeksforgeeks&itm_medium=article&itm_campaign=practice_card
+
+1. For undirected graph, the time can be local
+2. For directed graph, the time should be global for AP, AE and SCC
+3. For cycles and AP, AE, SCC related things, weight of the graph won't matter
+4. Tarjan algorithm facts:
+    1. Visited array can be removed if we use disc filled with -1 (AE, AP, SCC)
+    2. children (AP)
+    3. child != parent (optional for directed AE)
+    4. inStack for SCC
+
 */
 
 
@@ -37,6 +47,8 @@ class J001ArticulationPointsTarjan {
                 //but higher than the first branch, then current node would be considered as an AP which is not the case
             } else {
                 if(child != parent) {
+                    //1. For directed or undirected graph, this condition is essential for calculating APs
+
                     low[node] = Integer.min(low[node], disc[child]);
                     //1. why min(low[node], disc[child]) and not min(low[node], low[child]) ?
                     //disc because child is not parent, the current branch has started from child and ending at child.

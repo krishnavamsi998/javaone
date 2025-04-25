@@ -1,0 +1,109 @@
+hard: 79
+10. Regular Expression Matching Hard
+23. Merge k Sorted Lists Hard
+25. Reverse Nodes in k-Group Hard
+32. Longest Valid Parentheses Hard
+37. Sudoku Solver Hard
+41. First Missing Positive Hard
+42. Trapping Rain Water Hard
+44. Wildcard Matching Hard
+51. N-Queens Hard
+60. Permutation Sequence Hard
+68. Text Justification Hard
+76. Minimum Window Substring Hard
+84. Largest Rectangle in Histogram Hard
+85. Maximal Rectangle Hard
+123. Best Time to Buy and Sell Stock III Hard
+124. Binary Tree Maximum Path Sum Hard
+126. Word Ladder II Hard
+127. Word Ladder Hard
+214. Shortest Palindrome Hard
+224. Basic Calculator Hard
+239. Sliding Window Maximum Hard
+269. Alien Dictionary Hard ✅
+273. Integer to English Words Hard
+282. Expression Add Operators Hard
+301. Remove Invalid Parentheses Hard
+312. Burst Balloons Hard
+315. Count of Smaller Numbers After Self Hard
+317. Shortest Distance from All Buildings Hard
+329. Longest Increasing Path in a Matrix Hard
+332. Reconstruct Itinerary Hard
+354. Russian Doll Envelopes Hard
+410. Split Array Largest Sum Hard
+432. All O`one Data Structure Hard
+440. K-th Smallest in Lexicographical Order Hard
+446. Arithmetic Slices II - Subsequence Hard
+489. Robot Room Cleaner Hard
+493. Reverse Pairs Hard
+546. Remove Boxes Hard
+552. Student Attendance Record II Hard
+632. Smallest Range Covering Elements from K Lists Hard
+642. Design Search Autocomplete System Hard
+679. 24 Game Hard
+715. Range Module Hard
+727. Minimum Window Subsequence Hard
+741. Cherry Pickup Hard
+772. Basic Calculator III Hard
+773. Sliding Puzzle Hard
+810. Chalkboard XOR Game Hard
+815. Bus Routes Hard
+818. Race Car Hard
+843. Guess the Word Hard
+862. Shortest Subarray with Sum at Least K Hard
+975. Odd Even Jump Hard
+987. Vertical Order Traversal of a Binary Tree Hard
+992. Subarrays with K Different Integers Hard
+1106. Parsing A Boolean Expression Hard
+1192. Critical Connections in a Network Hard
+1526. Minimum Number of Increments on Subarrays to Form a Target Array Hard
+1825. Finding MK Average Hard
+1851. Minimum Interval to Include Each Query Hard
+2035. Partition Array Into Two Arrays to Minimize Sum Difference Hard
+2050. Parallel Courses III Hard
+2127. Maximum Employees to Be Invited to a Meeting Hard
+2263. Make Array Non-decreasing or Non-increasing Hard
+2290. Minimum Obstacle Removal to Reach Corner Hard
+2407. Longest Increasing Subsequence II Hard
+2458. Height of Binary Tree After Subtree Removal Queries Hard
+2463. Minimum Total Distance Traveled Hard
+2534. Time Taken to Cross the Door Hard
+2577. Minimum Time to Visit a Cell In a Grid Hard
+2663. Lexicographically Smallest Beautiful String Hard
+2991. Top Three Wineries Hard
+2995. Viewers Turned Streamers Hard
+3008. Find Beautiful Indices in the Given Array II Hard
+3283. Maximum Number of Moves to Kill All Pawns Hard
+3287. Find the Maximum Sequence Value of Array Hard
+3327. Check if DFS Strings Are Palindromes Hard
+3347. Maximum Frequency of an Element After Performing Operations II Hard
+3351. Sum of Good Subsequences Hard
+hard: 79
+
+
+hard: 24
+2402. Metting Rooms III⚠️
+2458. Height of Binary Tree After Subtree Removal Queries❌
+715. Range Module❌
+843. Guess the Word❌
+2713. Maximum Strictly Increasing Cells in a Matrix❌
+1803. Count Pairs With XOR in a Range❌
+975. Odd Even Jump❌
+759. Employee Free Time⚠️
+1639. Number of Ways to Form a Target String Given a Dictionary⚠️
+1857. Largest Color Value in a Directed Graph⚠️
+818. Race Car⚠️
+2407. Longest Increasing Subsequence II⚠️
+685. Redundant Connection II🌱
+68. Text Justification🌱
+23. Merge k Sorted Lists🌱
+862. Shortest Subarray with Sum at Least K🌱
+2448. Minimum Cost to Make Array Equal⚠️
+4. Median of Two Sorted Arrays🌱
+52. N-Queens II🌱
+329. Longest Increasing Path in a Matrix🌱
+185. Department Top Three Salaries⚠️
+312. Burst Balloons🌱
+25. Reverse Nodes in k-Group🌱
+239. Sliding Window Maximum🌱
+hard: 24
