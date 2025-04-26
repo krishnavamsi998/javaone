@@ -15,6 +15,8 @@ public class testing {
     public int maxWidthRamp(int[] nums) {
         int n = nums.length;
         List<Integer> stk = new ArrayList<>();
+        Map<Integer, Integer> map = new HashMap<>();
+        map.entrySet()
         int ramp = 0;
         for(int i = 0; i<n; i++ ) {
             if(stk.isEmpty() || stk.getLast() > nums[i]) stk.add(i);

@@ -203,16 +203,16 @@ med: 303
 986. Interval List Intersections Med.
 994. Rotting Oranges Med.
 1004. Max Consecutive Ones III Med.✅(two pointer, track only zeros)<a href="" target="_blank">link</a><br><br>
-1007. Minimum Domino Rotations For Equal Row Med.✅🌱🌱🌱🌱(brilliant solution, either top or bottom, don't do Math.min(count, n- count), compulsory aRotations and bRotations) <a href="https://leetcode.com/problems/interval-list-intersections/description/" target="_blank">link</a><br><br>
+1007. Minimum Domino Rotations For Equal Row Med.✅🌱🌱🌱🌱(puzzle, brilliant solution, either top or bottom, don't do Math.min(count, n- count), compulsory aRotations and bRotations) <a href="https://leetcode.com/problems/interval-list-intersections/description/" target="_blank">link</a><br><br>
 1011. Capacity To Ship Packages Within D Days Med.
-1043. Partition Array for Maximum Sum Med.
-1072. Flip Columns For Maximum Number of Equal Rows Med.
-1101. The Earliest Moment When Everyone Become Friends Med.
-1105. Filling Bookcase Shelves Med.
-1110. Delete Nodes And Return Forest Med.
-1136. Parallel Courses Med.
+1043. Partition Array for Maximum Sum Med.✅ (rec, dp) <a href="https://leetcode.com/problems/partition-array-for-maximum-sum/description/" target="_blank">link</a><br><br>
+1072. Flip Columns For Maximum Number of Equal Rows Med.✅🌱(puzzle) <a href="https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/description/" target="_blank">link</a><br><br>
+1101. The Earliest Moment When Everyone Become Friends Med.✅ (DSU) <a href="https://leetcode.ca/all/1101.html" target="_blank">link</a><br><br>
+1105. Filling Bookcase Shelves Med. ✅(rec, dp)<a href="https://leetcode.com/problems/filling-bookcase-shelves/description/" target="_blank">link</a><br><br>
+1110. Delete Nodes And Return Forest Med. ✅<a href="https://leetcode.com/problems/delete-nodes-and-return-forest/description/" target="_blank">link</a><br><br>
+1136. Parallel Courses Med. ✅🌱(DAG, Khan's, count courses taken) <a href="https://leetcode.ca/all/1136.html" target="_blank">link</a><br><br>
 1143. Longest Common Subsequence Med.
-1146. Snapshot Array Med.
+1146. Snapshot Array Med. <a href="https://leetcode.com/problems/longest-common-subsequence/description/" target="_blank">link</a><br><br>
 1155. Number of Dice Rolls With Target Sum Med.
 1174. Immediate Food Delivery II Med.
 1193. Monthly Transactions I Med.

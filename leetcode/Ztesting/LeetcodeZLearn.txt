@@ -14,3 +14,4 @@
 14. pq.add(), q.add(), pq.poll(), q.poll()
 15. Stack.push(), stack.add() both are same but use push()
 16. find m non over lapping subarrays of size k such that the maximum among these subarrays is minimized - binary search, not min in all subarrays
+17. Map.keySet(), map.values(), map.entrySet();
