@@ -175,35 +175,35 @@ med: 303
 725. Split Linked List in Parts Med.✅
 729. My Calendar I Med. [link](https://leetcode.com/problems/my-calendar-i/)✅🌱(line sweep, min(each[1], b) - max(each[0], a), treemap)
 731. My Calendar II Med.✅🌱(line sweep, overlapping intervals, List<int[]> intervals, overlaps) [link](https://leetcode.com/problems/my-calendar-ii/description/)
-735. Asteroid Collision Med.✅🌱(stack, need some attention)
+735. Asteroid Collision Med.✅🌱(use normal stack, don't go with monotonic stack, need some attention)
 739. Daily Temperatures Med.✅(next greater element, monotonic decreasing stack, don't forget to use while loop)
 743. Network Delay Time Med.✅(Dijkstra, while pq is not empty or for loop for v-1 with pq.isEmpty() check and i--)
 767. Reorganize String Med.✅🌱(freq array, max heap, (a,b) -> freq[b - 'a'] - freq[a - 'a'], pop two characters at a time)
 777. Swap Adjacent in LR String Med.✅
 779. K-th Symbol in Grammar Med.✅🌱 (binary tree, half of nth row of tree) [link](https://leetcode.com/problems/k-th-symbol-in-grammar/description/)
-785. Is Graph Bipartite? Med.
+785. Is Graph Bipartite? Med.✅
 833. Find And Replace in String Med.
-852. Peak Index in a Mountain Array Med.
-856. Score of Parentheses Med.
-863. All Nodes Distance K in Binary Tree Med.
+852. Peak Index in a Mountain Array Med.✅🌱
+856. Score of Parentheses Med.✅🌱 (stack, if '(' push 0, else while(stack.peek() != 0) val += stack.poll(), stack.poll()//removing '(', stack.push(v == 0? 1 : 2*val) )
+863. All Nodes Distance K in Binary Tree Med. ✅🌱(parentMap, neighboursMap, bfs, while->size->while(size--) )
 866. Prime Palindrome Med.
-875. Koko Eating Bananas Med.
+875. Koko Eating Bananas Med.✅🌱(l = 1 not 0, r = Max val in arr not sum of arr, binary search)
 900. RLE Iterator Med.
 901. Online Stock Span Med.
-904. Fruit Into Baskets Med.
-921. Minimum Add to Make Parentheses Valid Med.
+904. Fruit Into Baskets Med.✅🌱(two pointer, hashmap with fruit counter)
+921. Minimum Add to Make Parentheses Valid Med.✅🌱(trick/logic)
 930. Binary Subarrays With Sum Med.
-939. Minimum Area Rectangle Med.
-946. Validate Stack Sequences Med.
-962. Maximum Width Ramp Med.
-973. K Closest Points to Origin Med.
-974. Subarray Sums Divisible by K Med.
+939. Minimum Area Rectangle Med.✅🌱(super logic, hashMap x -> List.of(y) for every [x,y], for every pair of points, if the points make a diagonal, map.get(x1).contains(y2) and map.get(x2).contains(y1), calculate rectanlge)
+946. Validate Stack Sequences Med.✅🌱(trick, stack, push elements from pushed array, while stack peek == popped[j]? stack.pop j++, return stack.size() == 0)
+962. Maximum Width Ramp Med.✅🌱(monotonic stack, binary search, too much convoluted - be careful, there is another approach)
+973. K Closest Points to Origin Med.✅🌱(priority queue max heap whose comparator points to external method, (a,b) -> dist(b) - dist(a) )
+974. Subarray Sums Divisible by K Med.✅🌱(prefix sum, hash Map, modulus, remainder, negative remainder)
 981. Time Based Key-Value Store Med.
-983. Minimum Cost For Tickets Med.
+983. Minimum Cost For Tickets Med.✅(recursion, dp)
 986. Interval List Intersections Med.
 994. Rotting Oranges Med.
-1004. Max Consecutive Ones III Med.
-1007. Minimum Domino Rotations For Equal Row Med.
+1004. Max Consecutive Ones III Med.✅(two pointer, track only zeros)
+1007. Minimum Domino Rotations For Equal Row Med.✅🌱🌱🌱🌱(brilliant solution, either top or bottom, don't do Math.min(count, n- count), compulsory aRotations and bRotations) <a href="https://leetcode.com/problems/interval-list-intersections/description/" target="_blank">link</a><br>
 1011. Capacity To Ship Packages Within D Days Med.
 1043. Partition Array for Maximum Sum Med.
 1072. Flip Columns For Maximum Number of Equal Rows Med.

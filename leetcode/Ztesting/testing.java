@@ -11,19 +11,44 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 
 public class testing {
 
-    public int[] asteroidCollision(int[] asteroids) {
-        Stack<Integer> stack = new Stack<>();
-        for(int ast : asteroids) {
-            boolean flag = true;
-            while()
-        }
 
+    public int maxWidthRamp(int[] nums) {
+        int n = nums.length;
+        List<Integer> stk = new ArrayList<>();
+        int ramp = 0;
+        for(int i = 0; i<n; i++ ) {
+            if(stk.isEmpty() || stk.getLast() > nums[i]) stk.add(i);
+            int ind = bs(stk, 0, stk.size() - 1, nums[i]);
+            ramp = Math.max(ramp, i - ind + 1);
+        }
+        return ramp;
     }
 
+    private int bs(List<Integer> arr, int l, int r, int find) {
+        while(l <= r) {
+            int mid = (l + r)/2;
+            if(arr.get(mid) <= find) r = mid - 1;
+            else l = mid + 1;
+        }
+
+        return l;
+    }
     public static void main(String[] args) throws IOException {
-//        List<String> jsonMed = StringParing.getJsonQuestions(1);
-//        List<String> strMed = StringParing.getQuestions(1);
-//        List<String> common = new ArrayList<>();
+        List<String> jsonMed = StringParing.getJsonQuestions(1);
+        List<String> strMed = StringParing.getQuestions(1);
+        List<String> common = new ArrayList<>();
+
+        for(String s : strMed) {
+            if(s.startsWith("4."))continue;
+            int lastIndex = s.lastIndexOf(" Med");
+            if(lastIndex == -1) {
+                System.out.println(s + "\n");
+                continue;
+            }
+            common.add(s.substring(0, lastIndex) );
+        }
+
+        StringParing.printList(common);
 //        for(String a : jsonMed) {
 //            String prefix = a.substring(0, a.indexOf('.'));
 //            for(String s2 : strMed) {
@@ -42,7 +67,6 @@ public class testing {
 //        });
 //
 //        StringParing.printList(common);
-        System.out.println(-8%5);
 
     }
 }

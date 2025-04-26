@@ -5,6 +5,9 @@ import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
+/*
+https://leetcode.com/problems/strange-printer-ii/
+ */
 public class J001PaintGrid {
     public boolean isPrintable(int[][] targetGrid) {
         Map<Integer, int[]> map = new HashMap<>();

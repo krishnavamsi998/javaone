@@ -2,6 +2,15 @@ package graphs.mst;
 
 import java.util.Arrays;
 
+/*
+https://www.geeksforgeeks.org/problems/travelling-salesman-problem2732/1
+1. adjMatrix
+dp = new int[n][(1<<n)]
+2. new mask = mask | (1<<dest)
+3. recursion end case mask == ((1<<n) - 1) return cost[pos][0]
+
+ */
+
 public class J003TSP {
 
     private int rec(int pos, int mask, int[][] cost, int[][] dp) {
