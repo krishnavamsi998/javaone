@@ -202,7 +202,7 @@ med: 303
 983. Minimum Cost For Tickets Med.✅(recursion, dp)
 986. Interval List Intersections Med.
 994. Rotting Oranges Med.
-1004. Max Consecutive Ones III Med.✅(two pointer, track only zeros)
+1004. Max Consecutive Ones III Med.✅(two pointer, track only zeros)<a href="" target="_blank">link</a><br>
 1007. Minimum Domino Rotations For Equal Row Med.✅🌱🌱🌱🌱(brilliant solution, either top or bottom, don't do Math.min(count, n- count), compulsory aRotations and bRotations) <a href="https://leetcode.com/problems/interval-list-intersections/description/" target="_blank">link</a><br>
 1011. Capacity To Ship Packages Within D Days Med.
 1043. Partition Array for Maximum Sum Med.
