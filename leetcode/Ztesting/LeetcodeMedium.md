@@ -173,14 +173,14 @@ med: 303
 713. Subarray Product Less Than K Med.✅🌱 (division by subarray product❌ one by one division✅, prefix product, two pointer, binary search, similar to k smallest abs diff)
 721. Accounts Merge Med.✅🌱 (DSU with emails, parent Map<email, email>, rank not required, union yRoot to xRoot, map<parentEmail, List<emails>> parentEmailToEmails, List<List.of(emailToName(parentEmail), ...parentEmailToEmails.get(parentEmail)>>)
 725. Split Linked List in Parts Med.✅
-729. My Calendar I Med. [link](https://leetcode.com/problems/my-calendar-i/)✅🌱(line sweep, min(each[1], b) - max(each[0], a), treemap)
-731. My Calendar II Med.✅🌱(line sweep, overlapping intervals, List<int[]> intervals, overlaps) [link](https://leetcode.com/problems/my-calendar-ii/description/)
+729. My Calendar I Med. ✅🌱(line sweep, min(each[1], b) - max(each[0], a), treemap) <a href="https://leetcode.com/problems/my-calendar-i/" target="_blank">link</a><br><br>
+731. My Calendar II Med.✅🌱(line sweep, overlapping intervals, List<int[]> intervals, overlaps) <a href="https://leetcode.com/problems/my-calendar-ii/description/" target="_blank">link</a><br><br>
 735. Asteroid Collision Med.✅🌱(use normal stack, don't go with monotonic stack, need some attention)
 739. Daily Temperatures Med.✅(next greater element, monotonic decreasing stack, don't forget to use while loop)
 743. Network Delay Time Med.✅(Dijkstra, while pq is not empty or for loop for v-1 with pq.isEmpty() check and i--)
 767. Reorganize String Med.✅🌱(freq array, max heap, (a,b) -> freq[b - 'a'] - freq[a - 'a'], pop two characters at a time)
 777. Swap Adjacent in LR String Med.✅
-779. K-th Symbol in Grammar Med.✅🌱 (binary tree, half of nth row of tree) [link](https://leetcode.com/problems/k-th-symbol-in-grammar/description/)
+779. K-th Symbol in Grammar Med.✅🌱 (binary tree, half of nth row of tree) <a href="https://leetcode.com/problems/k-th-symbol-in-grammar/description/" target="_blank">link</a><br><br>>
 785. Is Graph Bipartite? Med.✅
 833. Find And Replace in String Med.
 852. Peak Index in a Mountain Array Med.✅🌱
@@ -191,7 +191,7 @@ med: 303
 900. RLE Iterator Med.
 901. Online Stock Span Med.
 904. Fruit Into Baskets Med.✅🌱(two pointer, hashmap with fruit counter)
-921. Minimum Add to Make Parentheses Valid Med.✅🌱(trick/logic)
+921. Minimum Add to Make Parentheses Valid Med.✅🌱(trick/logic/puzzle)
 930. Binary Subarrays With Sum Med.
 939. Minimum Area Rectangle Med.✅🌱(super logic, hashMap x -> List.of(y) for every [x,y], for every pair of points, if the points make a diagonal, map.get(x1).contains(y2) and map.get(x2).contains(y1), calculate rectanlge)
 946. Validate Stack Sequences Med.✅🌱(trick, stack, push elements from pushed array, while stack peek == popped[j]? stack.pop j++, return stack.size() == 0)
@@ -212,26 +212,26 @@ med: 303
 1110. Delete Nodes And Return Forest Med. ✅<a href="https://leetcode.com/problems/delete-nodes-and-return-forest/description/" target="_blank">link</a><br><br>
 1136. Parallel Courses Med. ✅🌱(DAG, Khan's, count courses taken) <a href="https://leetcode.ca/all/1136.html" target="_blank">link</a><br><br>
 1143. Longest Common Subsequence Med.
-1146. Snapshot Array Med. <a href="https://leetcode.com/problems/longest-common-subsequence/description/" target="_blank">link</a><br><br>
-1155. Number of Dice Rolls With Target Sum Med.
-1174. Immediate Food Delivery II Med.
-1193. Monthly Transactions I Med.
-1218. Longest Arithmetic Subsequence of Given Difference Med.
-1229. Meeting Scheduler Med.
-1233. Remove Sub-Folders from the Filesystem Med.
-1248. Count Number of Nice Subarrays Med.
-1249. Minimum Remove to Make Valid Parentheses Med.
-1277. Count Square Submatrices with All Ones Med.
-1310. XOR Queries of a Subarray Med.
-1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance Med.
-1347. Minimum Number of Steps to Make Two Strings Anagram Med.
-1348. Tweet Counts Per Frequency Med.
-1358. Number of Substrings Containing All Three Characters Med.
-1367. Linked List in Binary Tree Med.
-1371. Find the Longest Substring Containing Vowels in Even Counts Med.
-1381. Design a Stack With Increment Operation Med.
-1405. Longest Happy String Med.
-1423. Maximum Points You Can Obtain from Cards Med.
+1146. Snapshot Array Med. ✅🌱🌱🌱(TreeMap<snapId, Integer> at each index of arr, edge cases) <a href="https://leetcode.com/problems/longest-common-subsequence/description/" target="_blank">link</a><br><br>
+1155. Number of Dice Rolls With Target Sum Med. (rec, dp) <a href="https://leetcode.com/problems/number-of-dice-rolls-with-target-sum/description/" target="_blank">link</a><br><br>
+1174. Immediate Food Delivery II Med. (SQL) <a href="https://leetcode.com/problems/immediate-food-delivery-ii/description/" target="_blank">link</a><br><br>
+1193. Monthly Transactions I Med. (SQL) <a href="https://leetcode.com/problems/monthly-transactions-i/" target="_blank">link</a><br><br>
+1218. Longest Arithmetic Subsequence of Given Difference Med.✅🌱 (Dp solution for LIS is not efficient here, use HashMap for prev's LIS)<a href="https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference/description/" target="_blank">link</a><br><br>
+1229. Meeting Scheduler Med.✅🌱(sort by start time, line sweep, if a ends early i++ else j++) <a href="https://leetcode.ca/all/1229.html" target="_blank">link</a><br><br>
+1233. Remove Sub-Folders from the Filesystem Med.✅🌱(puzzle, sort the array, every folder between to non-sub folder will belong to first non-sub folder, don't forget '/' because a/b and a/bc are both non-sub folders) <a href="https://leetcode.com/problems/remove-sub-folders-from-the-filesystem/" target="_blank">link</a><br><br>
+1248. Count Number of Nice Subarrays Med.✅🌱🌱🌱🌱🌱(no. of subarrays containing exactly k odd numbers = subarrays containing k or less odd numbers - subarrays containing k-1 or less odd numbers) <a href="https://leetcode.com/problems/count-number-of-nice-subarrays/" target="_blank">link</a><br><br>
+1249. Minimum Remove to Make Valid Parentheses Med.✅🌱(puzzle, stack, don't confuse between if and while) <a href="https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/description/" target="_blank">link</a><br><br>
+1277. Count Square Submatrices with All Ones Med. 🌱(the number of squares starting at a cell is the length of its max square diagonal, the current cell diagonal length = 1 + Math.min(dp(i+1,j), dp(i,j+1), dp(i+1,j+1))) <a href="https://leetcode.com/problems/count-square-submatrices-with-all-ones/description/" target="_blank">link</a><br><br>
+1310. XOR Queries of a Subarray Med. (prefix xor, simple) <a href="https://leetcode.com/problems/xor-queries-of-a-subarray/description/" target="_blank">link</a><br><br>
+1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance Med. (Floyd warshall all pair shortest path, for sparse graph, dijkstra is better to find all pair shortest path) <a href="https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/description/" target="_blank">link</a><br><br>
+1347. Minimum Number of Steps to Make Two Strings Anagram Med. ✅(char counter, simple) <a href="https://leetcode.com/problems/minimum-number-of-steps-to-make-two-strings-anagram/description/" target="_blank">link</a><br><br>
+1348. Tweet Counts Per Frequency Med. 🌱(Map<tweet, List<time>>, check code) <a href="https://leetcode.com/problems/tweet-counts-per-frequency/description/" target="_blank">link</a><br><br>
+1358. Number of Substrings Containing All Three Characters Med. 🌱🌱🌱🌱🌱(two pointer, check code, subarray atmost count from left, subarray atleast count towards right end)<a href="https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/" target="_blank">link</a><br><br>
+1367. Linked List in Binary Tree Med. 🌱(return dfs(root, head) || isSubPath(head, root.left) || isSubPath(head, root.right), can use KMP) <a href="https://leetcode.com/problems/linked-list-in-binary-tree/description/" target="_blank">link</a><br><br>
+1371. Find the Longest Substring Containing Vowels in Even Counts Med.🌱🌱🌱🌱🌱 (prefix, bit manipulation, puzzle) <a href="https://leetcode.com/problems/find-the-longest-substring-containing-vowels-in-even-counts/description/" target="_blank">link</a><br><br>
+1381. Design a Stack With Increment Operation Med. 🌱🌱🌱🌱(check code, normal stack, inc[] array to store increments only at a specific index) <a href="https://leetcode.com/problems/design-a-stack-with-increment-operation/description/" target="_blank">link</a><br><br>
+1405. Longest Happy String Med. (similar to 767. Reorganize String Med, pq, pop twice) <a href="https://leetcode.com/problems/longest-happy-string/description/" target="_blank">link</a><br><br>
+1423. Maximum Points You Can Obtain from Cards Med. 🌱(minimum sum subarray of size n-k) <a href="https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/description/" target="_blank">link</a><br><br>
 1438. Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit Med.
 1492. The kth Factor of n Med.
 1497. Check If Array Pairs Are Divisible by k Med.
