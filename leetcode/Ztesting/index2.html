@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Coding Solutions</title>
+
+    <!-- Include Prism.js CSS for syntax highlighting (dark theme) -->
+    <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-okaidia.css" rel="stylesheet" />
+
+    <!-- Include Prism.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+
+    <!-- Include Java language support for Prism -->
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-java.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: white;
+        }
+
+        header {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .index, .solutions {
+            padding: 20px;
+        }
+
+        .index a {
+            display: block;
+            padding: 10px;
+            margin: 5px 0;
+            color: #00bcd4;
+            text-decoration: none;
+            border-bottom: 1px solid #444;
+        }
+
+        .index a:hover {
+            background-color: #555;
+        }
+
+        .solution {
+            padding: 20px;
+            margin-top: 30px;
+            border-top: 2px solid #444;
+        }
+
+        .solution pre {
+            background-color: #282828;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+
+        .goToIndex {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 5px 10px;
+            background-color: #00bcd4;
+            color: #121212;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .goToIndex:hover {
+            background-color: #008c9e;
+        }
+
+        hr {
+            border: 1px solid #444;
+        }
+
+<!--        html {-->
+<!--            scroll-behavior: smooth; /* For smooth scrolling behavior */-->
+<!--        }-->
+    </style>
+</head>
+<body>
+
+<header>
+    Java Coding Solutions
+</header>
+
+<div class="index" id="index">
+    <h2>Index of Questions</h2>
+    <a href="#solution1">Question 1: Solution for Problem 1</a>
+    <a href="#solution2">Question 2: Solution for Problem 2</a>
+    <a href="#solution3" id="question3">Question 3: Solution for Problem 3</a>
+</div>
+
+<div class="solutions">
+    <div class="solution" id="solution1">
+        <h3>Solution 1: Problem 1 <a href="#index" class="goToIndex">goToIndex</a></h3>
+        <pre><code class="language-java">
+public class Solution1 {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+        </code></pre>
+    </div>
+
+    <hr>
+
+    <div class="solution" id="solution2">
+        <h3>Solution 2: Problem 2 <a href="#index" class="goToIndex">goToIndex</a></h3>
+        <pre><code class="language-java">
+public class Solution2 {
+    public static void main(String[] args) {
+        int sum = 0;
+        for (int i = 1; i <= 10; i++) {
+            sum += i;
+        }
+        System.out.println("Sum: " + sum);
+    }
+}
+        </code></pre>
+    </div>
+
+    <hr>
+
+    <div class="solution" id="solution3">
+        <h3>Solution 3: Problem 3 <a href="#question3" class="goToIndex">goToIndex</a></h3>
+        <pre><code class="language-java">
+public class Solution3 {
+    public static void main(String[] args) {
+        String[] words = {"apple", "banana", "cherry"};
+        for (String word : words) {
+            System.out.println(word);
+        }
+    }
+}
+        </code></pre>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,3 +1,5 @@
+package Ztesting;
+
 import java.awt.*;
 import java.awt.datatransfer.DataFlavor;
 import java.awt.datatransfer.Transferable;
@@ -133,7 +135,7 @@ public class DragAndDropApp extends JFrame {
 
     public static void main(String[] args) {
         SwingUtilities.invokeLater(() -> {
-            String folderPath = "C:\\Users\\krish\\Programming\\VisualProjects\\javaone\\leetcode\\graphs\\testing";  // Change to your folder path
+            String folderPath = "C:\\Users\\krish\\Programming\\VisualProjects\\AddFolderToWorkSpace\\leetcode\\arrays\\2Pointer";  // Change to your folder path
             new DragAndDropApp(folderPath).setVisible(true);
         });
     }

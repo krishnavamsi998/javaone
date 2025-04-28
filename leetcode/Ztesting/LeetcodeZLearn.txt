@@ -16,4 +16,6 @@
 16. find m non over lapping subarrays of size k such that the maximum among these subarrays is minimized - binary search, not min in all subarrays
 17. Map.keySet(), map.values(), map.entrySet();
 18. TreeMap<T, K> tmap, tmap.floorEntry(), tmap.floorKey(), tmap.ceilingEntry(), tmap.ceilingKey(), entry.getKey(), entry.getValue(), the reference variable should also be treeMap and not Map
+19. alternating bits fibonacci series
+20. all possible subsets in problem no.260 in your sheet
 

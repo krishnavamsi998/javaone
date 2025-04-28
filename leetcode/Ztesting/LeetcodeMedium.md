@@ -232,7 +232,7 @@ med: 303
 1381. Design a Stack With Increment Operation Med. 🌱🌱🌱🌱(check code, normal stack, inc[] array to store increments only at a specific index) <a href="https://leetcode.com/problems/design-a-stack-with-increment-operation/description/" target="_blank">link</a><br><br>
 1405. Longest Happy String Med. (similar to 767. Reorganize String Med, pq, pop twice) <a href="https://leetcode.com/problems/longest-happy-string/description/" target="_blank">link</a><br><br>
 1423. Maximum Points You Can Obtain from Cards Med. 🌱(minimum sum subarray of size n-k) <a href="https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/description/" target="_blank">link</a><br><br>
-1438. Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit Med.
+1438. Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit Med.🌱🌱🌱🌱🌱
 1492. The kth Factor of n Med.
 1497. Check If Array Pairs Are Divisible by k Med.
 1509. Minimum Difference Between Largest and Smallest Value in Three Moves Med.
@@ -247,7 +247,7 @@ med: 303
 1813. Sentence Similarity III Med.
 1823. Find the Winner of the Circular Game Med.
 1834. Single-Threaded CPU Med.
-1838. Frequency of the Most Frequent Element Med.
+1838. Frequency of the Most Frequent Element Med.🌱🌱🌱🌱🌱
 1845. Seat Reservation Manager Med.
 1861. Rotating the Box Med.
 1934. Confirmation Rate Med.
