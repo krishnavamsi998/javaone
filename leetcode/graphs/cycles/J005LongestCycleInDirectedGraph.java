@@ -5,6 +5,11 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Queue;
 
+
+/*
+https://leetcode.com/problems/longest-cycle-in-a-graph/description/
+ */
+
 class J005DFS {
     private int dfs(int[] edges, int u, int steps, boolean[] visited, boolean[] recVisited, Map<Integer, Integer> map) {
         if(visited[u])return 0;

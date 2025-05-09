@@ -1,3 +1,5 @@
+package cheatsheets.striver.recursionandbacktracking.java;
+
 import java.util.List;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -6,7 +8,7 @@ import java.util.stream.Collectors;
 https://leetcode.com/problems/permutations/description/
 */
 
-class Solution {
+class Permutations {
     public List<List<Integer>> permute(int[] nums) {
         List<List<Integer>> answer = new ArrayList<>();
         rec(nums, 0, answer);

@@ -1,20 +1,24 @@
+package cheatsheets.striver.recursion;
+
 import java.util.ArrayList;
 import java.util.List;
 
-class Solution {
-    public List<List<Integer>> subsets(int[] nums) {
-        List<List<Integer>> answer = new ArrayList<>();
-        List<Integer> temp = new ArrayList<>();
-        rec(nums, 0, temp, answer);
-        return answer;
+
+/*
+https://www.geeksforgeeks.org/problems/subset-sums2234/1
+ */
+
+class SubsetSum {
+    public ArrayList<Integer> subsetSums(int[] arr) {
+        List<Integer> answer = new ArrayList<>();
+        rec(arr, 0, 0, answer);
+        return new ArrayList<>(answer);
     }
 
-    private void rec(int[] nums, int ind, List<Integer> temp, List<List<Integer>> answer) {
-        answer.add(new ArrayList<>(temp));
-        for(int i = ind; i<nums.length; i++) {
-            temp.add(nums[i]);
-            rec(nums, i + 1, temp, answer);
-            temp.removeLast();
+    private void rec(int[] arr, int ind, int sum, List<Integer> answer) {
+        answer.add(sum);
+        for(int i = ind; i<arr.length; i++) {
+            rec(arr, i + 1, sum + arr[i], answer);
         }
     }
 }

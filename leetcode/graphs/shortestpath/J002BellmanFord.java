@@ -37,41 +37,41 @@ public class J002BellmanFord {
 }
 
 
-//class Solution {
-//    int[] bellmanFord(int V, int[][] edges, int src) {
-//        List<List<int[]>> adjList = getAdjList(edges, V);
-//
-//        int[] dist = new int[V];
-//        Arrays.fill(dist, (int)1e8);
-//        dist[src] = 0;
-//
-//        Queue<Integer> pq = new ArrayDeque<>();
-//        pq.offer(src);
-//
-//        for(int i = 0; i<V; i++) {
-//            int size = pq.size();
-//            while(size-- != 0) {
-//                int u = pq.poll();
-//                for(int[] child : adjList.get(u)) {
-//                    int v = child[0], weight = child[1];
-//                    if(dist[v] > dist[u] + weight) {
-//                        if(i == V-1)return new int[]{-1};
-//                        dist[v] = dist[u] + weight;
-//                        pq.add(v);
-//                    }
-//                }
-//            }
-//        }
-//
-//        return dist;
-//    }
-//    static private List<List<int[]>> getAdjList(int[][] edges, int V) {
-//        List<List<int[]>> adjList = new ArrayList<>(V);
-//        for(int i = 0; i<V; i++) adjList.add(new ArrayList<>());
-//        for(int[] edge : edges) {
-//            int u = edge[0], v = edge[1], w = edge[2];
-//            adjList.get(u).add(new int[]{v, w});
-//        }
-//        return adjList;
-//    }
-//}
+class Solution {
+    int[] bellmanFord(int V, int[][] edges, int src) {
+        List<List<int[]>> adjList = getAdjList(edges, V);
+
+        int[] dist = new int[V];
+        Arrays.fill(dist, (int)1e8);
+        dist[src] = 0;
+
+        Queue<Integer> pq = new ArrayDeque<>();
+        pq.offer(src);
+
+        for(int i = 0; i<V; i++) {
+            int size = pq.size();
+            while(size-- != 0) {
+                int u = pq.poll();
+                for(int[] child : adjList.get(u)) {
+                    int v = child[0], weight = child[1];
+                    if(dist[v] > dist[u] + weight) {
+                        if(i == V-1)return new int[]{-1};
+                        dist[v] = dist[u] + weight;
+                        pq.add(v);
+                    }
+                }
+            }
+        }
+
+        return dist;
+    }
+    static private List<List<int[]>> getAdjList(int[][] edges, int V) {
+        List<List<int[]>> adjList = new ArrayList<>(V);
+        for(int i = 0; i<V; i++) adjList.add(new ArrayList<>());
+        for(int[] edge : edges) {
+            int u = edge[0], v = edge[1], w = edge[2];
+            adjList.get(u).add(new int[]{v, w});
+        }
+        return adjList;
+    }
+}

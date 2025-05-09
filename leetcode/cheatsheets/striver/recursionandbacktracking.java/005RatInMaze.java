@@ -1,3 +1,5 @@
+package cheatsheets.striver.recursionandbacktracking.java;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -5,7 +7,7 @@ import java.util.List;
 https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1
 */
 
-class Solution {
+class RatInMaze {
     private int[] iPath = new int[]{1, 0, 0, -1}, jPath = new int[]{0, -1, 1, 0};
     private String path = "DLRU";
     public ArrayList<String> findPath(ArrayList<ArrayList<Integer>> mat) {

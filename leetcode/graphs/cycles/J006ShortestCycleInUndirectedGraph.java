@@ -2,7 +2,7 @@ package graphs.cycles;
 
 import java.util.*;
 
-class J006BFSEachNode {
+class BFSEachNode {
     public int findShortestCycle(int V, int[][] edges) {
         List<List<Integer>> adjList = getAdjList(edges, V);
         int answer = Integer.MAX_VALUE;
@@ -44,7 +44,7 @@ class J006BFSEachNode {
 }
 
 
-class J006BFSEachEdge {
+class BFSEachEdge {
 
     private int minDistance(List<List<Integer>> adjList, int V, int src, int dest) {
         boolean[] visited = new boolean[V];

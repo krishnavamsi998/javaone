@@ -1,3 +1,5 @@
+package cheatsheets.striver.recursionandbacktracking.java;
+
 import java.util.List;
 import java.util.ArrayList;
 
@@ -5,7 +7,7 @@ import java.util.ArrayList;
 https://leetcode.com/problems/sudoku-solver/description/
 */
 
-class Solution {
+class SudokuSolver {
     public void solveSudoku(char[][] board) {
         solve(board);
     }

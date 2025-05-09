@@ -31,7 +31,7 @@ public class testing {
 
         File file = new File("C:\\Users\\krish\\Downloads\\google6MonthMedium.txt");
         BufferedReader bufferedReader = new BufferedReader(new FileReader(file));
-        Map<Integer, String> map = new HashMap<>();
+        List<String> list = new ArrayList<>();
         String line = "";
         while((line = bufferedReader.readLine()) != null) {
             if(!line.contains(".")) {
@@ -39,21 +39,23 @@ public class testing {
                 continue;
             }
             int num = Integer.parseInt(line.substring(0, line.indexOf('.')));
-            map.put(num, line);
+            list.add(line.substring(0, line.length() - 11));
         }
 
-        List<String> uncommon = new ArrayList<>();
-        for(String s : strMed) {
-            int num = Integer.parseInt(s.substring(0, s.indexOf('.')));
-            if(map.containsKey(num)){
-                common.add(map.get(num));
-            } else {
-                uncommon.add(s);
-            }
-        }
+        StringParsing.printList(list);
 
-        StringParsing.printList(common);
-        StringParsing.printList(uncommon);
+//        List<String> uncommon = new ArrayList<>();
+//        for(String s : strMed) {
+//            int num = Integer.parseInt(s.substring(0, s.indexOf('.')));
+//            if(map.containsKey(num)){
+//                common.add(map.get(num));
+//            } else {
+//                uncommon.add(s);
+//            }
+//        }
+//
+//        StringParsing.printList(common);
+//        StringParsing.printList(uncommon);
 
     }
 }
@@ -179,9 +181,9 @@ class StringParsing {
         Collections.sort(medium, StringParsing::comparePercentage);
         Collections.sort(easy, StringParsing::comparePercentage);
         Collections.sort(hard, StringParsing::comparePercentage);
-        File google6MonthMedium = new File("C:\\Users\\krish\\Downloads\\google6MonthMedium.txt");
-        File google6MonthHard = new File("C:\\Users\\krish\\Downloads\\google6MonthHard.txt");
-        File google6MonthEasy = new File("C:\\Users\\krish\\Downloads\\google6MonthEasy.txt");
+        File google6MonthMedium = new File("C:\\Users\\krish\\Downloads\\google6MonthMedium.md");
+        File google6MonthHard = new File("C:\\Users\\krish\\Downloads\\google6MonthHard.md");
+        File google6MonthEasy = new File("C:\\Users\\krish\\Downloads\\google6MonthEasy.md");
         if(!google6MonthMedium.exists()) google6MonthMedium.createNewFile();
         if(!google6MonthHard.exists()) google6MonthHard.createNewFile();
         if(!google6MonthEasy.exists()) google6MonthEasy.createNewFile();

@@ -1,3 +1,4 @@
+package cheatsheets.striver.recursion;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -7,7 +8,7 @@ import java.util.List;
 https://leetcode.com/problems/subsets-ii/description/
 */
 
-class Solution {
+class AllSubsetsTwo1 {
     public List<List<Integer>> subsetsWithDup(int[] nums) {
         List<List<Integer>> answer = new ArrayList<>();
         Arrays.sort(nums);
@@ -27,7 +28,7 @@ class Solution {
     }
 }
 
-class Solution2 {
+class AllSubsetsTwo2 {
     public List<List<Integer>> subsetsWithDup(int[] nums) {
         List<List<Integer>> answer = new ArrayList<>();
         Arrays.sort(nums);

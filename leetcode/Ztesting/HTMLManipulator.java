@@ -13,7 +13,7 @@ import Ztesting.JsonStructure.LeetcodeEntry;
 
 public class HTMLManipulator {
 
-    public static void generateHtml(List<LeetcodeEntry> entries) {
+    public static void generateHtml(List<LeetcodeEntry> entries, String relativePathForOutput) {
         try {
             // Load the HTML document
             File inputFile = new File("Ztesting\\index3.html");
@@ -27,7 +27,7 @@ public class HTMLManipulator {
 
             // Save the updated document using Java NIO
             String outputHtml = doc.html();
-            Files.write(Paths.get("Ztesting\\index4.html"), outputHtml.getBytes("UTF-8"));
+            Files.write(Paths.get(relativePathForOutput), outputHtml.getBytes("UTF-8"));
 
             System.out.println("HTML file has been updated successfully!");
 

@@ -1,69 +1,45 @@
 package google;
 import java.util.*;
 
+//This is a stable sort and the best know stable sort algorithm takes O(n^2) without extra space
+//So there is no solution with O(1) space complexity while keeping the time complexity to O(n)
 class Solution {
-    public int countMaxOrSubsets(int[] nums) {
+    public int[] rearrangeArray(int[] nums) {
         int n = nums.length;
-        int maxOrValue = 0;
-        // Calculate the maximum OR value
+        int[] result = new int[n];
+
+        int posIndex = 0;
+        int negIndex = 1;
+
         for (int num : nums) {
-            maxOrValue |= num;
-        }
-        Integer[][] memo = new Integer[n][maxOrValue + 1];
-        return countSubsetsRecursive(nums, 0, 0, maxOrValue, memo);
-    }
-
-    private int countSubsetsRecursive(int[] nums, int index, int currentOr, int targetOr, Integer[][] memo) {
-        // Base case: reached the end of the array
-        if (index == nums.length) {
-            return (currentOr == targetOr) ? 1 : 0;
+            if (num > 0) {
+                result[posIndex] = num;
+                posIndex += 2;
+            } else {
+                result[negIndex] = num;
+                negIndex += 2;
+            }
         }
 
-        // Check if the result for this state is already memoized
-        if (memo[index][currentOr] != null) {
-            return memo[index][currentOr];
-        }
-
-        // Don't include the current number
-        int countWithout = countSubsetsRecursive(nums, index + 1, currentOr, targetOr, memo);
-
-        // Include the current number
-        int countWith = countSubsetsRecursive(nums, index + 1, currentOr | nums[index], targetOr, memo);
-
-        // Memoize and return the result
-        return memo[index][currentOr] = countWithout + countWith;
+        return result;
     }
 }
+
+//If stable sort is not required, we can sort them in place
 
 class Solution2 {
-
-    public int countMaxOrSubsets(int[] nums) {
-        // Calculate the maximum possible OR value
-        int maxOrValue = 0;
-        for (int num : nums) {
-            maxOrValue |= num;
-        }
-
-        int totalSubsets = 1 << nums.length; // 2^n subsets
-        int subsetsWithMaxOr = 0;
-
-        // Iterate through all possible subsets
-        for (int subsetMask = 0; subsetMask < totalSubsets; subsetMask++) {
-            int currentOrValue = 0;
-
-            // Calculate OR value for the current subset
-            for (int i = 0; i < nums.length; i++) {
-                if (((subsetMask) & (1 << i)) == 1) {
-                    currentOrValue |= nums[i];
-                }
+    public void rearrange(int[] nums) {
+        int i = 0, j = 0;
+        while (j < nums.length) {
+            if ((i % 2 == 0 && nums[j] > 0) || (i % 2 == 1 && nums[j] < 0)) {
+                int temp = nums[i];
+                nums[i] = nums[j];
+                nums[j] = temp;
+                i++;
             }
-
-            // If current subset's OR equals maxOrValue, increment count
-            if (currentOrValue == maxOrValue) {
-                subsetsWithMaxOr++;
-            }
+            j++;
         }
-
-        return subsetsWithMaxOr;
     }
+
 }
+

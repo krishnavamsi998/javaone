@@ -13,7 +13,7 @@ https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph/1?itm_s
 3. shortest path in DAG with negative weights - bellman ford
 3. shortest path in undirected unweighted acyclic graph - bfs/dfs
  */
-public class J004ShortestPathInDAG {
+class ShortestPathInDAG1 {
 
     private void dfs(List<List<int[]>> adjList, int u, boolean[] visited, Stack<Integer> stack) {
         visited[u] = true;

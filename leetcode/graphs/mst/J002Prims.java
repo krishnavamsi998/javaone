@@ -21,7 +21,7 @@ https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1?itm_source=geeksf
            }
      }
  */
-public class J002Prims {
+class Prims {
     static int spanningTree(int V, int E, List<List<int[]>> adj) {
         boolean[] visited = new boolean[V];
         Queue<int[]> pq = new PriorityQueue<>((a,b) -> Integer.compare(a[1], b[1]));

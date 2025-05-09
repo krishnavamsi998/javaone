@@ -1,3 +1,5 @@
+package cheatsheets.striver.recursion;
+
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -6,7 +8,7 @@ import java.util.List;
 https://leetcode.com/problems/combination-sum-ii/
 */
 
-class Solution {
+class CombinationsTwo {
     public List<List<Integer>> combinationSum2(int[] candidates, int target) {
         List<List<Integer>> answer = new ArrayList<>();
         Arrays.sort(candidates);

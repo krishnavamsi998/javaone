@@ -1,3 +1,5 @@
+package cheatsheets.striver.recursion;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -5,7 +7,7 @@ import java.util.List;
 https://leetcode.com/problems/permutation-sequence/description/
 */
 
-class Solution {
+class KthPermutation {
     public String getPermutation(int n, int k) {
         int nMinusOneFact = 1;
         List<Integer> arr = new ArrayList<>();

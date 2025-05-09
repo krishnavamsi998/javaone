@@ -8,7 +8,7 @@ https://www.geeksforgeeks.org/problems/biconnected-graph2528/1?itm_source=geeksf
 import java.util.ArrayList;
 import java.util.List;
 
-public class J003BiconnectedGraph {
+class BiconnectedGraph {
 
     static int count;
     static void tarjan(List<List<Integer>> adjList, int parent, int node, int time, int[] disc, int[] low, boolean[] visited) {
