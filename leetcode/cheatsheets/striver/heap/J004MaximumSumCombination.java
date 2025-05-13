@@ -19,7 +19,6 @@ class MaximumSumCombination {
             b[n-1-i] = temp;
         }
 
-
         PriorityQueue<int[]> pq = new PriorityQueue<>((x, y) -> y[0] - x[0]);
         pq.add(new int[]{a[0] + b[0], 0, 0});
         HashSet<String> visited = new HashSet<>();
