@@ -13,7 +13,7 @@ size of parent array in dsu should be maxDeadline + 1
 for loop in dsu should iterate for 0 to size(including)
 
  */
-class JobScheduling {
+class JobScheduling1 {
     private class Job{
         int deadline, profit;
         Job(int d, int p) {
