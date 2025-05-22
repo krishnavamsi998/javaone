@@ -10,7 +10,7 @@ that give the max value
 
 
 //tle tle tle tle tle tle tle tle
-class Solution {
+class Kadane1 {
     public int maxSubArray(int[] nums) {
         return rec(nums, 0, false);
     }
@@ -29,7 +29,7 @@ class Solution {
 }
 
 
-class Solution2 {
+class Kadane2 {
     public int maxSubArray(int[] nums) {
         int currMax = 0, allMax = (int)-1e5;
         for(int i : nums) {
@@ -40,7 +40,7 @@ class Solution2 {
     }
 }
 
-class Solution3 {
+class Kadane3 {
     public int maxSubArray(int[] nums) {
         int answer = nums[0]; //not Integer.MIN_VALUE or 0 or (int)-1e5;
         for(int i = 1; i<nums.length; i++) {
@@ -54,7 +54,7 @@ class Solution3 {
 
 
 //Minimum subarray size is k
-class Solution4 {
+class Kadane4 {
     public int maxSubArray(int[] nums) {
         int k = 1;
         int ksum = 0;

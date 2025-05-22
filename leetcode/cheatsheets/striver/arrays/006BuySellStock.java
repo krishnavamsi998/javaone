@@ -9,7 +9,7 @@ https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
 */
 
 //minimum subarray size is 1
-class Solution {
+class BuySellStock1 {
     public int maxProfit(int[] prices) {
         int maxProfit = 0, buy = prices[0];
         for(int i : prices) {
@@ -23,7 +23,7 @@ class Solution {
 }
 
 //minimum subarray size is 0
-class Solution2 {
+class BuySellStock2 {
     public int maxProfit(int[] prices) {
         int currProfit = 0, maxProfit = 0;
         for(int i = 1; i<prices.length; i++) {

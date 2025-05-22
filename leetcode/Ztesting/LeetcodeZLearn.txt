@@ -26,7 +26,7 @@
 4. string.startsWith() instead of string.indexOf()
 5. int[] arr; arr.clone();
 1. map.keySet()
-
+x. int[][] mat = new int[][]{{a,b}, {c,d}};
 
 Similar Problems
 1. longest subarray whose sum is at most k (two pointer for both positive and negative values)

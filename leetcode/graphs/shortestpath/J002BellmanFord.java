@@ -15,7 +15,7 @@ https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-alg
 7. If the graph doesn't have negative weights, it's better to use Dijkstra
  */
 
-public class J002BellmanFord {
+class BellmanFord {
 
     public int[] bellmanFord(int V, int[][] edges, int src) {
         int[] dist = new int[V];
@@ -37,7 +37,7 @@ public class J002BellmanFord {
 }
 
 
-class Solution {
+class SPFA {
     int[] bellmanFord(int V, int[][] edges, int src) {
         List<List<int[]>> adjList = getAdjList(edges, V);
 

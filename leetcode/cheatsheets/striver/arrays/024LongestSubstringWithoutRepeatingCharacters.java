@@ -1,9 +1,9 @@
-
+package cheatsheets.striver.arrays;
 
 /*
 https://leetcode.com/problems/longest-substring-without-repeating-characters/
 */
-class Solution {
+class LongestSubstringWithoutRepeatingCharacters1 {
     public int lengthOfLongestSubstring(String s) {
         int arr[] = new int[128];
         int i = 0, j = 0, answer =0 ;

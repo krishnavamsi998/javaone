@@ -33,7 +33,7 @@ Summary:
 2. Dijkstra - any positive weighted graph unless DAG (Topological)
 3. BFS - any unweighted graph
  */
-public class J001Dijkstra {
+class Dijkstra {
     public int[] dijkstra(int V, int[][] edges, int src) {
         List<List<int[]>> adjList = getAdjList(edges, V);
         Queue<int[]> q = new PriorityQueue<>(Comparator.comparingInt(a -> a[1]));
@@ -86,7 +86,7 @@ public class J001Dijkstra {
     }
 }
 
-class J001DijkstraWithoutVisitedArray {
+class DijkstraWithoutVisitedArray {
     public int[] dijkstra(int V, int[][] edges, int src) {
         List<List<int[]>> adjList = getAdjList(edges, V);
 
@@ -131,7 +131,7 @@ class J001DijkstraWithoutVisitedArray {
     }
 }
 
-class J001StandardDijkstraImplementation {
+class StandardDijkstraImplementation {
     public int[] dijkstra(int V, int[][] edges, int src) {
         List<List<int[]>> adjList = getAdjList(edges, V);
 
@@ -147,6 +147,12 @@ class J001StandardDijkstraImplementation {
             int distance = pq.peek()[1];
             pq.poll();
             if(dist[node] < distance) continue;
+            // This shouldn't be <= as you might think (if the node was reached before with the same distance, why process it twice)
+            // The dist array will be updating the distance to fringe vertices, so when a vertex is initially processed to a new distance
+            // d from the initial Integer.MAX_VALUE, the dist[vertex] is updated to d. Now when the pq pop's this vertex, and if we put
+            // the condition <=, the loop will continue without processing the vertex's children!
+            // Don't worry that a vertex might get two entries with same distances
+            // because an entry will only be made if dist[child] > dist[node] + weight
             for(int[] v : adjList.get(node)) {
                 int child = v[0], weight = v[1];
                 if(dist[child] > dist[node] + weight) {
@@ -170,7 +176,7 @@ class J001StandardDijkstraImplementation {
         return adjList;
     }
 }
-class J001DijkstraAdjMatrix {
+class DijkstraAdjMatrix {
 
     private int getMin(int[] dist, boolean[] visited) {
         int distance = Integer.MAX_VALUE, u = -1;
