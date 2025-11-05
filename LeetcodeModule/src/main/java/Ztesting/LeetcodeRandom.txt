@@ -1,0 +1,8 @@
+3	Text Justification	Hard
+4	Minimum Window Substring
+5	Maximal Rectangle	Hard
+6	The Skyline Problem	Hard
+7	Maximal Square	Medium
+8	Find Median from Data Stream	Hard
+9	Bulls and Cows	Medium
+10	Count of Smaller Numbers After Self	Hard
