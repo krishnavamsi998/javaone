@@ -4,7 +4,8 @@ import java.util.List;
 import java.util.Arrays;
 import java.util.stream.Collectors;
 
-class Solution {
+
+public class J003NextPermutation {
     public void nextPermutation(int[] nums) {
         List<Integer> arr = Arrays.stream(nums).boxed().collect(Collectors.toList());
         int n = arr.size();
@@ -42,5 +43,3 @@ class Solution {
         arr[b] = temp;
     }
 }
-
-

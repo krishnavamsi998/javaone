@@ -122,7 +122,6 @@ class LongestPathInDAG2 {
 class LongestPathInDAG3 {
     public static int[] maximumDistance(int v, int e, int src, int[][] edges) {
         List<List<int[]>> adjList = getAdjlist(edges, v);
-        int[] topo = getTopo(adjList, v).stream().mapToInt(Integer::intValue).toArray();
 
         int[] dist = new int[v];
         for(int i=0; i<v; i++) dist[i] = Integer.MIN_VALUE;
@@ -147,33 +146,6 @@ class LongestPathInDAG3 {
 
 
         return dist;
-    }
-
-    private static List<Integer> getTopo(List<List<int[]>> adjList, int V) {
-        int[] indegree = new int[V];
-        for(List<int[]> children : adjList) {
-            for(int[] child : children) {
-                indegree[child[0]]++;
-            }
-        }
-
-        Queue<Integer> q = new ArrayDeque<>();
-        for(int i = 0; i<V; i++) {
-            if(indegree[i] == 0)
-                q.add(i);
-        }
-
-        List<Integer> answer = new ArrayList<>();
-        while(!q.isEmpty()) {
-            int node = q.poll();
-            answer.add(node);
-            for(int[] child : adjList.get(node)) {
-                indegree[child[0]]--;
-                if(indegree[child[0]] == 0)q.add(child[0]);
-            }
-        }
-
-        return answer;
     }
 
     private static List<List<int[]>> getAdjlist(int[][] edges, int V) {

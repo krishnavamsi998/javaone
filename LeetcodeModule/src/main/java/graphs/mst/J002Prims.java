@@ -1,5 +1,6 @@
 package graphs.mst;
 
+import java.util.Comparator;
 import java.util.List;
 import java.util.PriorityQueue;
 import java.util.Queue;
@@ -24,7 +25,7 @@ https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1?itm_source=geeksf
 class Prims {
     static int spanningTree(int V, int E, List<List<int[]>> adj) {
         boolean[] visited = new boolean[V];
-        Queue<int[]> pq = new PriorityQueue<>((a,b) -> Integer.compare(a[1], b[1]));
+        Queue<int[]> pq = new PriorityQueue<>(Comparator.comparingInt(a -> a[1]));
         pq.add(new int[]{0, 0});
         int sum = 0;
         for(int i =0; i<V; i++) {
