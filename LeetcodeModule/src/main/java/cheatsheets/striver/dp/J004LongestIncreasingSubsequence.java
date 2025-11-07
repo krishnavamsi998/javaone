@@ -4,7 +4,7 @@ package cheatsheets.striver.dp;
 https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1?itm_source=geeksforgeeks&itm_medium=article&itm_campaign=practice_card
 */
 
-public class J002LongestIncreasingSubsequence {
+public class J004LongestIncreasingSubsequence {
     public class Solution1 {
         public int lengthOfLIS(int[] nums) {
             int n = nums.length;

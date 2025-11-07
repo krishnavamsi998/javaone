@@ -3,7 +3,7 @@ package cheatsheets.striver.dp;
 /*
 https://www.geeksforgeeks.org/problems/maximum-sum-increasing-subsequence4749/1
  */
-public class J005MaxSumIncreasingSequence {
+public class J006MaxSumIncreasingSequence {
 
     public class Solution1 {
         public int maxSumIS(int arr[]) {

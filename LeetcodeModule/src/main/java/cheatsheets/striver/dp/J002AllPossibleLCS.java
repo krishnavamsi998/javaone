@@ -5,7 +5,7 @@ import java.util.*;
 /*
 https://www.geeksforgeeks.org/problems/print-all-lcs-sequences3413/0
  */
-public class J004AllPossibleLCS {
+public class J002AllPossibleLCS {
 
     public class Solution {
         public List<String> allLCS(String s1, String s2) {

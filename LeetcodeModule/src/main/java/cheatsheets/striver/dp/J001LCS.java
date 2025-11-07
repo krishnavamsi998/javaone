@@ -4,7 +4,7 @@ package cheatsheets.striver.dp;
 /*
 https://leetcode.com/problems/longest-common-subsequence/
  */
-public class J003LCS {
+public class J001LCS {
     public class Solution1 {
         public int longestCommonSubsequence(String text1, String text2) {
             int m = text1.length(), n = text2.length();

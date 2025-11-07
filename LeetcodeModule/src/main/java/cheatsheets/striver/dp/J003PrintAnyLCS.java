@@ -3,7 +3,7 @@ package cheatsheets.striver.dp;
 /*
 https://www.geeksforgeeks.org/problems/print-all-lcs-sequences3413/0
  */
-public class J005PrintAnyLCS {
+public class J003PrintAnyLCS {
 
     public class Solution1 {
         public String lcs(String s1, String s2) {

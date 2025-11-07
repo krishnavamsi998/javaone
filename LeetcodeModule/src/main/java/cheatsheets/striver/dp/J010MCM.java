@@ -5,7 +5,7 @@ import java.util.Arrays;
 /*
 https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1
  */
-public class J006MCM {
+public class J010MCM {
     public class Solution1 {
         static int matrixMultiplication(int arr[]) {
             int n = arr.length;

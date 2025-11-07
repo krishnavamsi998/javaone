@@ -4,7 +4,7 @@ package cheatsheets.striver.dp;
 /*
 https://leetcode.com/problems/maximum-product-subarray/
  */
-public class J001MaxProductSubArray {
+public class J007MaxProductSubArray {
     public class Solution1 {
         public int maxProduct(int[] nums) {
             int mx = 1, mn = 1, answer = Integer.MIN_VALUE;
