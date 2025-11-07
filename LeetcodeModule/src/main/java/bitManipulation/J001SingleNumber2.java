@@ -18,7 +18,7 @@ class SingleNumberTwo1{
             if(arr[i]%3 != 0)answer |= (1<<i);
         }
         return answer;
-    }b
+    }
 }
 
 class SingleNumberTwo2 {
