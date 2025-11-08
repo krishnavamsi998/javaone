@@ -10,7 +10,6 @@ public class J009CircleOfStrings {
     private boolean isEvenDegree(Map<Character, List<Character>> adj) {
         int[] indegree = new int[127], outdegree = new int[127];
         Map<Integer, Integer> ma = new HashMap<>();
-        ma.valu
         for(Map.Entry<Character, List<Character>> each : adj.entrySet()) {
             outdegree[each.getKey()] = each.getValue().size();
             for(Character v : each.getValue()) {

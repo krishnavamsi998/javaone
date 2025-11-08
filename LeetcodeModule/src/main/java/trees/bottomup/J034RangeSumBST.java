@@ -1,0 +1,14 @@
+package trees.bottomup;
+
+import datastructures.TreeNode;
+
+public class J034RangeSumBST {
+    public static class Solution1 {
+        public int rangeSumBST(TreeNode root, int low, int high) {
+            if(root == null)return 0;
+            if(root.val < low)return rangeSumBST(root.right, low, high);
+            else if(root.val > high) return rangeSumBST(root.left, low, high);
+            else return rangeSumBST(root.left, low, root.val) + rangeSumBST(root.right, root.val, high) + root.val;
+        }
+    }
+}
