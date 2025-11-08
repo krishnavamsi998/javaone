@@ -5,7 +5,7 @@ https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1?
 
 
 public class J002MatrixMedian {
-    public class Solution1 {
+    public static class Solution1 {
         int median(int mat[][]) {
             int low = Integer.MAX_VALUE, high = Integer.MIN_VALUE;
             int m = mat.length;

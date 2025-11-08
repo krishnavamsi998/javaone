@@ -1,7 +1,7 @@
 package cheatsheets.striver.binarysearch;
 
 public class J003SingleElementInSortedArray {
-    public class Solution1 {
+    public static class Solution1 {
         public int singleNonDuplicate(int[] nums) {
             if(nums.length == 1)return nums[0];
             int n = nums.length;

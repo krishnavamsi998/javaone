@@ -13,18 +13,21 @@ else x^2 will overflow Long.MAX_VALUE and the calculation will be impossible
 n can be up to Long.MAX_VALUE
  */
 public class J002ModularExponentiationForLargeNumbers {
-    public long PowMod(long x, long n, long m) {
-        long result = 1;
-        while(n > 0) {
-            if(n%2 == 1) {
-                result = (result*x)%m;
-                n--;
-            } else {
-                x = (x*x)%m;
-                n/=2;
-            }
-        }
 
-        return result;
+    public class Solution {
+        public long PowMod(long x, long n, long m) {
+            long result = 1;
+            while(n > 0) {
+                if(n%2 == 1) {
+                    result = (result*x)%m;
+                    n--;
+                } else {
+                    x = (x*x)%m;
+                    n/=2;
+                }
+            }
+
+            return result;
+        }
     }
 }

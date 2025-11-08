@@ -3,12 +3,12 @@ package heap;
 import java.util.PriorityQueue;
 
 public class J002SeatReservationManager {
-    public static class SeatManager {
 
+    public class Solution {
         private PriorityQueue<Integer> pq;
         int n, i;
 
-        public SeatManager(int n) {
+        public Solution(int n) {
             this.n = n;
             this.pq = new PriorityQueue<>();
             this.i = 0;

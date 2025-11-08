@@ -19,19 +19,22 @@ we have also marked (a^i)(b^j)(c^k)...p, since we can factor out a resulting in
 time complexity: N*log(log(n))
  */
 public class J001SieveOfEratosthenes {
-    static ArrayList<Integer> sieveOfEratosthenes(int n) {
-        boolean[] arr = new boolean[n + 1];
-        Arrays.fill(arr, true);
-        for(int p = 2; p*p<=n; p++) {
-            if(arr[p] == true) {
-                for(int j = p*p; j<=n; j+=p) {
-                    arr[j] = false;
+
+    public class Solution {
+        static ArrayList<Integer> sieveOfEratosthenes(int n) {
+            boolean[] arr = new boolean[n + 1];
+            Arrays.fill(arr, true);
+            for(int p = 2; p*p<=n; p++) {
+                if(arr[p] == true) {
+                    for(int j = p*p; j<=n; j+=p) {
+                        arr[j] = false;
+                    }
                 }
             }
-        }
 
-        ArrayList<Integer> answer = new ArrayList<>();
-        for(int i = 2; i<=n; i++) if(arr[i] == true)answer.add(i);
-        return answer;
+            ArrayList<Integer> answer = new ArrayList<>();
+            for(int i = 2; i<=n; i++) if(arr[i] == true)answer.add(i);
+            return answer;
+        }
     }
 }
