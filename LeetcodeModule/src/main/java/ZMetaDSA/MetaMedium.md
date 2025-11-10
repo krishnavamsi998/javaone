@@ -40,10 +40,10 @@ Title,Difficulty,Frequency
 ✅19,https://leetcode.com/problems/remove-nth-node-from-end-of-list ,Remove Nth Node From End of List,Medium,49.2,62.5
 ✅33,https://leetcode.com/problems/search-in-rotated-sorted-array ,Search in Rotated Sorted Array,Medium,43.0,62.5
 78,https://leetcode.com/problems/subsets ,Subsets,Medium,81.0,62.5
-139,https://leetcode.com/problems/word-break ,Word Break,Medium,48.4,62.5
+✅139,https://leetcode.com/problems/word-break ,Word Break,Medium,48.4,62.5
 173,https://leetcode.com/problems/binary-search-tree-iterator ,Binary Search Tree Iterator,Medium,75.0,62.5
-207,https://leetcode.com/problems/course-schedule ,Course Schedule,Medium,49.4,62.5
-249,https://leetcode.com/problems/group-shifted-strings ,Group Shifted Strings,Medium,67.4,62.5
+✅207,https://leetcode.com/problems/course-schedule ,Course Schedule,Medium,49.4,62.5
+⚜️✅249,https://leetcode.com/problems/group-shifted-strings ,Group Shifted Strings,Medium,67.4,62.5
 ✅253,https://leetcode.com/problems/meeting-rooms-ii ,Meeting Rooms II,Medium,52.2,62.5
 398,https://leetcode.com/problems/random-pick-index ,Random Pick Index,Medium,64.6,62.5
 498,https://leetcode.com/problems/diagonal-traverse ,Diagonal Traverse,Medium,63.3,62.5
