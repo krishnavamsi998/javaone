@@ -98,17 +98,17 @@ Title,Difficulty,Frequency
 36,https://leetcode.com/problems/valid-sudoku ,Valid Sudoku,Medium,62.4,37.5
 39,https://leetcode.com/problems/combination-sum ,Combination Sum,Medium,74.9,37.5
 40,https://leetcode.com/problems/combination-sum-ii ,Combination Sum II,Medium,57.8,37.5
-45,https://leetcode.com/problems/jump-game-ii ,Jump Game II,Medium,41.6,37.5
-46,https://leetcode.com/problems/permutations ,Permutations,Medium,80.8,37.5
-55,https://leetcode.com/problems/jump-game ,Jump Game,Medium,39.6,37.5
-61,https://leetcode.com/problems/rotate-list ,Rotate List,Medium,40.1,37.5
-63,https://leetcode.com/problems/unique-paths-ii ,Unique Paths II,Medium,43.3,37.5
+✅ 45,https://leetcode.com/problems/jump-game-ii ,Jump Game II,Medium,41.6,37.5
+✅ 46,https://leetcode.com/problems/permutations ,Permutations,Medium,80.8,37.5
+✅ 55,https://leetcode.com/problems/jump-game ,Jump Game,Medium,39.6,37.5
+✅✅ 61,https://leetcode.com/problems/rotate-list ,Rotate List,Medium,40.1,37.5
+✅ 63,https://leetcode.com/problems/unique-paths-ii ,Unique Paths II,Medium,43.3,37.5
 72,https://leetcode.com/problems/edit-distance ,Edit Distance,Medium,59.0,37.5
 74,https://leetcode.com/problems/search-a-2d-matrix ,Search a 2D Matrix,Medium,52.4,37.5
 80,https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii ,Remove Duplicates from Sorted Array II,Medium,63.0,37.5
 81,https://leetcode.com/problems/search-in-rotated-sorted-array-ii ,Search in Rotated Sorted Array II,Medium,39.0,37.5
 90,https://leetcode.com/problems/subsets-ii ,Subsets II,Medium,59.7,37.5
-91,https://leetcode.com/problems/decode-ways ,Decode Ways,Medium,36.6,37.5
+✅✅ 91,https://leetcode.com/problems/decode-ways ,Decode Ways,Medium,36.6,37.5
 92,https://leetcode.com/problems/reverse-linked-list-ii ,Reverse Linked List II,Medium,49.7,37.5
 98,https://leetcode.com/problems/validate-binary-search-tree ,Validate Binary Search Tree,Medium,34.5,37.5
 102,https://leetcode.com/problems/binary-tree-level-order-traversal ,Binary Tree Level Order Traversal,Medium,70.8,37.5
@@ -156,7 +156,7 @@ Title,Difficulty,Frequency
 556,https://leetcode.com/problems/next-greater-element-iii ,Next Greater Element III,Medium,34.6,37.5
 567,https://leetcode.com/problems/permutation-in-string ,Permutation in String,Medium,47.4,37.5
 621,https://leetcode.com/problems/task-scheduler ,Task Scheduler,Medium,61.7,37.5
-735,https://leetcode.com/problems/asteroid-collision ,Asteroid Collision,Medium,45.7,37.5
+✅✅ 735,https://leetcode.com/problems/asteroid-collision ,Asteroid Collision,Medium,45.7,37.5
 739,https://leetcode.com/problems/daily-temperatures ,Daily Temperatures,Medium,67.5,37.5
 767,https://leetcode.com/problems/reorganize-string ,Reorganize String,Medium,56.3,37.5
 784,https://leetcode.com/problems/letter-case-permutation ,Letter Case Permutation,Medium,75.2,37.5
@@ -195,8 +195,8 @@ Title,Difficulty,Frequency
 240,https://leetcode.com/problems/search-a-2d-matrix-ii ,Search a 2D Matrix II,Medium,55.4,25.0
 261,https://leetcode.com/problems/graph-valid-tree ,Graph Valid Tree,Medium,49.4,25.0
 271,https://leetcode.com/problems/encode-and-decode-strings ,Encode and Decode Strings,Medium,49.8,25.0
-274,https://leetcode.com/problems/h-index ,H-Index,Medium,40.4,25.0
-275,https://leetcode.com/problems/h-index-ii ,H-Index II,Medium,38.9,25.0
+✅ 274,https://leetcode.com/problems/h-index ,H-Index,Medium,40.4,25.0
+✅ 275,https://leetcode.com/problems/h-index-ii ,H-Index II,Medium,38.9,25.0
 277,https://leetcode.com/problems/find-the-celebrity ,Find the Celebrity,Medium,48.5,25.0
 285,https://leetcode.com/problems/inorder-successor-in-bst ,Inorder Successor in BST,Medium,50.8,25.0
 310,https://leetcode.com/problems/minimum-height-trees ,Minimum Height Trees,Medium,42.0,25.0
