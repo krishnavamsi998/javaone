@@ -4,57 +4,24 @@ import java.io.*;
 import java.util.*;
 
 public class PureTesting {
+    static Map<Integer, Long> map = new HashMap<>();
     public static void main(String[] args) throws InterruptedException, IOException {
-
-        String s = "root/";
-        for(String ss : s.split("/")) {
-            System.out.println(ss + "    size: " + ss.length());
-        }
-//        File file = new File("/home/krishna-vamsi/coding/javaone/LeetcodeModule/src/main/java/Ztesting/chessRishika.html");
-//        BufferedReader reader = new BufferedReader(new FileReader(file));
-//
-//        List<String> arr = new ArrayList<>();
-//        String ss;
-//        while( (ss = reader.readLine()) != null) {
-//            if(ss.equals("[") || ss.equals("]") || ss.isEmpty())continue;
-//            arr.add(ss.substring(1, ss.length()-2));
-//        }
-//
-//
-//        Map<String, Integer> map = new TreeMap<>();
-//        for(String s : arr) {
-//            map.put(s, map.getOrDefault(s, 0) + 1);
-//        }
-//
-//        List<Person> list = new ArrayList<>();
-//
-//        System.out.println("Number of people: " + map.size() + "\n\n");
-//
-//        for(String key : map.keySet()) {
-//            Person person = new Person(key, map.get(key));
-//            list.add(person);
-//        }
-//        Collections.sort(list, Comparator.comparingInt(a -> a.count));
-//
-//        for(Person person : list) {
-//            System.out.println(person.name + " = " + person.count);
+//        for(int i = 0; i<= 1000000000; i++) {
+//            Long answer = getMaxValue(i);
+//            if(answer > Integer.MAX_VALUE) System.out.println(true);
 //        }
 
+        System.out.println(getMaxValue(1000000000));
     }
 
-    private static class Person {
-        String name;
-        int count;
-        Person(String name, int count) {
-            this.name = name;
-            this.count = count;
-        }
+    private static Long getMaxValue(int n) {
+        if(n<5)return (long)n;
+        if(map.containsKey(n))return map.get((long)n);
+        Long maxValue = getMaxValue(n/2) + getMaxValue(n/3) + getMaxValue(n/4);
+        map.put((long)n, Math.max(maxValue, n));
+        return map.get((long)n);
     }
 
-    private static void method() {
-        TreeMap<Integer, String> map = new TreeMap<>();
-        Map.Entry<Integer, String> entry = map.floorEntry(1);
-    }
 
 }
 
