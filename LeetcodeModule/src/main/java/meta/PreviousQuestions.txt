@@ -1,0 +1,65 @@
+1. Sort even odd indices independently
+2. Making a large island
+
+
+1. Binary tree level order traversal
+2. Substring with concatenation of all words
+3. Find the number of visible mountains
+4. Insert delete getRandom O(1)
+5. Super pow
+6. Check if a parentheses string can be valid
+
+1. Closest Binary Tree value 2
+2. Count subarrays with given sum
+3. Find peak element 2
+4. Top K frequent elements
+
+1. Maximum Depth Of Binary tree
+2. Shortest Distance from all buildings
+3. Making a large island
+4. Boats to save people
+
+1. Campus bikes 2
+2. Count subarrays where max elements appears at least K times
+3. 0 1 knapsack
+4. Variation of Buy sell stock
+
+1. Reverse LL in groups of K
+2. Shortest path in grid
+3. Sliding window Maximum
+4. Given Two sorted arrays, find the kth smallest element in the union of both arrays
+
+1. Binary tree right side view
+2. Sort a k messed array
+3. Buildings with ocean view
+4. Capacity to ship packages within D days
+5. Maximum sum of non adjacent elements
+6. Compare two linked lists of strings
+
+1. Reverse Pairs
+2. Bottom view of BT
+3. Minimum adj swaps to make a valid array
+4. Binary tree vertical order traversal
+5. Array nesting
+6. Top k frequent elements
+
+1. Spiral matrix
+2. Finding the kth largest element in a stream of integers
+3. Word break
+4. LFU cache
+5. Meeting scheduler
+6. Longest increasing subsequence
+
+1. Minimum window substring
+2. minimum remove to make valid parentheses
+3. Sum root to leaf numbers
+4. Compare two linked lists where each node contains a character array.
+
+
+sadfafdasdf
+
+
+1. Banking System
+2. In Memory database
+3. Cloud storage system
+4. Working Hours Registration program

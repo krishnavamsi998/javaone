@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Two Pointer - Leetcode Java Solutions</title>
+    <style>
+        body {
+          font-family: Arial, sans-serif;
+          padding: 30px;
+        }
+
+        h1 {
+          color: #2c3e50;
+        }
+
+        ul {
+          list-style: none;
+          padding: 0;
+        }
+
+        li {
+          padding: 10px;
+          margin: 5px 0;
+          background-color: #f2f2f2;
+          border-radius: 4px;
+        }
+
+        .pagination {
+          margin-top: 20px;
+        }
+
+        .pagination button {
+          padding: 8px 12px;
+          margin: 0 5px;
+          font-size: 14px;
+          cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Two Pointer Solutions</h1>
+
+<ul id="questionList"></ul>
+
+<div class="pagination">
+    <button onclick="prevPage()">Previous</button>
+    <span id="pageInfo"></span>
+    <button onclick="nextPage()">Next</button>
+</div>
+
+<script>
+    // 🔢 Sample data
+    const questions = Array.from({ length: 53 }, (_, i) => `Two Pointer Question ${i + 1}`);
+
+    const pageSize = 10;
+    let currentPage = 1;
+
+    function renderPage() {
+      const list = document.getElementById('questionList');
+      list.innerHTML = "";
+
+      const start = (currentPage - 1) * pageSize;
+      const end = start + pageSize;
+      const pageItems = questions.slice(start, end);
+
+      pageItems.forEach(q => {
+        const li = document.createElement('li');
+        li.textContent = q;
+        list.appendChild(li);
+      });
+
+      document.getElementById('pageInfo').textContent =
+        `Page ${currentPage} of ${Math.ceil(questions.length / pageSize)}`;
+    }
+
+    function nextPage() {
+      if (currentPage < Math.ceil(questions.length / pageSize)) {
+        currentPage++;
+        renderPage();
+      }
+    }
+
+    function prevPage() {
+      if (currentPage > 1) {
+        currentPage--;
+        renderPage();
+      }
+    }
+
+    // Initial render
+    renderPage();
+</script>
+
+</body>
+</html>

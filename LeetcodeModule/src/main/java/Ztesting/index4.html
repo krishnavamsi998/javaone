@@ -1,0 +1,1508 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Java Coding Solutions</title><!-- Include Prism.js CSS for syntax highlighting (dark theme) -->
+  <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-okaidia.css" rel="stylesheet"><!-- Include Prism.js library -->
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script><!-- Include Java language support for Prism -->
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-java.min.js"></script>
+  <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #161616;
+            color: white;
+        }
+
+        header {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .index, .solutions {
+            padding: 20px;
+        }
+
+        .index a {
+            display: inline-block;
+            padding: 10px;
+            margin: 5px 0;
+            color: #00bcd4;
+            text-decoration: none;
+            border-bottom: 1px solid #444;
+        }
+
+
+        .index a:hover {
+            background-color: #555;
+        }
+
+        .solution {
+            padding: 20px;
+            margin-top: 30px;
+            border-top: 2px solid #444;
+        }
+
+        .solution pre {
+            background-color: #282828;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+
+        .goToIndex {
+            display: inline-block;
+            margin-top: 10px;
+            margin-left: 10px;
+            padding: 5px 10px;
+            background-color: #00bcd4;
+            color: #121212;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .goToIndex:hover {
+            background-color: #008c9e;
+        }
+
+        hr {
+            border: 1px solid #444;
+        }
+        h4 a {
+            display: inline;
+            margin-right: 10px;  /* Add some space between the links if desired */
+        }
+
+<!--        html {-->
+<!--            scroll-behavior: smooth; /* For smooth scrolling behavior */-->
+<!--        }-->
+    </style>
+ </head>
+ <body>
+  <header>
+   Java Coding Solutions
+  </header>
+  <div class="index" id="index">
+   <h2>Index of Questions</h2><!--    <a href="#solution1">Question 1: Solution for Problem 1</a><a href="https://leetcode.com/problems/path-with-minimum-effort/description/" target="_blank">link</a><br>--> <!--    <a href="#solution1">Question 1: Solution for Problem 1</a><br>--> <!--    <a href="#solution2">Question 2: Solution for Problem 2</a><br>--> <!--    <a href="#solution3" id="question3">Question 3: Solution for Problem 3</a><br>--> <a href="#solution1" id="question1">question 1: 1007. Minimum Domino Rotations For Equal Row 🌱🌱🌱🌱</a><a href="https://leetcode.com/problems/minimum-domino-rotations-for-equal-row/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution2" id="question2">question 2: 1248. Count Number of Nice Subarrays</a><a href="https://leetcode.com/problems/count-number-of-nice-subarrays/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution3" id="question3">question 3: 1358. Number of Substrings Containing All Three Characters</a><a href="https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution4" id="question4">question 4: 1367. Linked List in Binary Tree</a><a href="https://leetcode.com/problems/linked-list-in-binary-tree/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution5" id="question5">question 5: 1371. Find the Longest Substring Containing Vowels in Even Counts</a><a href="https://leetcode.com/problems/find-the-longest-substring-containing-vowels-in-even-counts/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution6" id="question6">question 6: 1381. Design a Stack With Increment Operation</a><a href="https://leetcode.com/problems/design-a-stack-with-increment-operation/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution7" id="question7">question 7: 1405. Longest Happy String</a><a href="https://leetcode.com/problems/longest-happy-string/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution8" id="question8">question 8: 1423. Maximum Points You Can Obtain from Cards</a><a href="https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution9" id="question9">question 9: 1438. Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit</a><a href="https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution10" id="question10">question 10: 1492. The kth Factor of n</a><a href="https://leetcode.com/problems/the-kth-factor-of-n/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution11" id="question11">question 11: 1497. Check If Array Pairs Are Divisible by k</a><a href="https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution12" id="question12">question 12: 1509. Minimum Difference Between Largest and Smallest Value in Three Moves</a><a href="https://leetcode.com/problems/minimum-difference-between-largest-and-smallest-value-in-three-moves/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution13" id="question13">question 13: 1590. Make Sum Divisible by P</a><a href="https://leetcode.com/problems/make-sum-divisible-by-p/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution14" id="question14">question 14: 1593. Split a String Into the Max Number of Unique Substrings</a><a href="https://leetcode.com/problems/split-a-string-into-the-max-number-of-unique-substrings/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution15" id="question15">question 15: 1631. Path With Minimum Effort</a><a href="https://leetcode.com/problems/path-with-minimum-effort/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution16" id="question16">question 16: 1642. Furthest Building You Can Reach</a><a href="https://leetcode.com/problems/furthest-building-you-can-reach/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution17" id="question17">question 17: 1650 - Lowest Common Ancestor of a Binary Tree III</a><a href="https://leetcode.ca/2020-06-06-1650-Lowest-Common-Ancestor-of-a-Binary-Tree-III/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution18" id="question18">question 18: 1658. Minimum Operations to Reduce X to Zero</a><a href="https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution19" id="question19">question 19: 1696. Jump Game VI</a><a href="https://leetcode.com/problems/jump-game-vi/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution20" id="question20">question 20: 1743. Restore the Array From Adjacent Pairs 🌱(using set won't work because the initial adjacency will no longer exist)</a><a href="https://leetcode.com/problems/restore-the-array-from-adjacent-pairs/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution21" id="question21">question 21: 1813. Sentence Similarity III</a><a href="https://leetcode.com/problems/sentence-similarity-iii/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution22" id="question22">question 22: 1823. Find the Winner of the Circular Game 🌱(Josephus problem)</a><a href="https://leetcode.com/problems/find-the-winner-of-the-circular-game/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution23" id="question23">question 23: 1834. Single-Threaded CPU 🌱🌱🌱 (Sorting array + priority queue, difficult while loop, check code)</a><a href="https://leetcode.com/problems/single-threaded-cpu/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution24" id="question24">question 24: 1838. Frequency of the Most Frequent Element🌱🌱🌱🌱🌱(Very good loop and clean code, check code)</a><a href="https://leetcode.com/problems/frequency-of-the-most-frequent-element/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution25" id="question25">question 25: 1845. Seat Reservation Manager🌱 (Design)</a><a href="https://leetcode.com/problems/seat-reservation-manager/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution26" id="question26">question 26: 1861. Rotating the Box🌱(check code)</a><a href="https://leetcode.com/problems/rotating-the-box/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution27" id="question27">question 27: 1942. The Number of the Smallest Unoccupied Chair 🌱🌱🌱</a><a href="https://leetcode.com/problems/the-number-of-the-smallest-unoccupied-chair/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution28" id="question28">question 28: 1963. Minimum Number of Swaps to Make the String Balanced 🌱🌱</a><a href="https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution29" id="question29">question 29: 1975. Maximum Matrix Sum 🌱</a><a href="https://leetcode.com/problems/maximum-matrix-sum/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution30" id="question30">question 30: 1976. Number of Ways to Arrive at Destination</a><a href="https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution31" id="question31">question 31: 2007. Find Original Array From Doubled Array</a><a href="https://leetcode.com/problems/find-original-array-from-doubled-array/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution32" id="question32">question 32: 2018. Check if Word Can Be Placed In Crossword 🌱(Brute force)</a><a href="https://leetcode.com/problems/check-if-word-can-be-placed-in-crossword/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution33" id="question33">question 33: 2044. Count Number of Maximum Bitwise-OR Subsets</a><a href="https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br>
+  </div>
+  <div class="solutions" id="solutions">
+   <!--    <div class="solution" id="solution1">--> <!--        <h3>Solution 1: Problem 1 <a href="#index" class="goToIndex">goToIndex</a></h3>--> <!--        <pre><code class="language-java">--> <!--public class Solution1 {--> <!--    public static void main(String[] args) {--> <!--        System.out.println("Hello, World!");--> <!--    }--> <!--}--> <!--        </code></pre>--> <!--    </div>--> <!--    <hr>--> <!--    <div class="solution" id="solution2">--> <!--        <h3>Solution 2: Problem 2 <a href="#index" class="goToIndex">goToIndex</a></h3>--> <!--        <pre><code class="language-java">--> <!--public class Solution2 {--> <!--    public static void main(String[] args) {--> <!--        int sum = 0;--> <!--        for (int i = 1; i <= 10; i++) {--> <!--            sum += i;--> <!--        }--> <!--        System.out.println("Sum: " + sum);--> <!--    }--> <!--}--> <!--        </code></pre>--> <!--    </div>--> <!--    <hr>--> <!--    <div class="solution" id="solution3">--> <!--        <h3>Solution 3: Problem 3 <a href="#question3" class="goToIndex">goToIndex</a></h3>--> <!--        <pre><code class="language-java">--> <!--public class Solution3 {--> <!--    public static void main(String[] args) {--> <!--        String[] words = {"apple", "banana", "cherry"};--> <!--        for (String word : words) {--> <!--            System.out.println(word);--> <!--        }--> <!--    }--> <!--}--> <!--        </code></pre>--> <!--    </div>-->
+   <div class="solution" id="solution1">
+    <h3>1007. Minimum Domino Rotations For Equal Row 🌱🌱🌱🌱<a href="#question1" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/minimum-domino-rotations-for-equal-row/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public int minDominoRotations(int[] tops, int[] bottoms) {
+        int result = check(tops[0], tops, bottoms);
+        if (result != -1) return result;
+        return check(bottoms[0], tops, bottoms);
+    }
+
+    private int check(int target, int[] tops, int[] bottoms) {
+        int rotationTop = 0;
+        int rotationBottom = 0;
+        
+        for (int i = 0; i &lt; tops.length; i++) {
+            if (tops[i] != target &amp;&amp; bottoms[i] != target) {
+                return -1;
+            } else if (tops[i] != target) {
+                rotationTop++;
+            } else if (bottoms[i] != target) {
+                rotationBottom++;
+            }
+        }
+        
+        return Math.min(rotationTop, rotationBottom);
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution2">
+    <h3>1248. Count Number of Nice Subarrays<a href="#question2" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/count-number-of-nice-subarrays/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public int numberOfSubarrays(int[] nums, int k) {
+        return atMost(nums, k) - atMost(nums, k - 1);
+    }
+
+    private int atMost(int[] nums, int k) {
+        int left = 0, res = 0, count = 0;
+
+        for (int right = 0; right &lt; nums.length; right++) {
+            if (nums[right] % 2 != 0) k--;
+
+            while (k &lt; 0) {
+                if (nums[left++] % 2 != 0) k++;
+            }
+
+            res += right - left + 1;
+        }
+
+        return res;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution3">
+    <h3>1358. Number of Substrings Containing All Three Characters<a href="#question3" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public int numberOfSubstrings(String s) {
+        int[] count = new int[3]; // count of 'a', 'b', 'c'
+        int res = 0;
+        int left = 0;
+
+        for (int right = 0; right &lt; s.length(); right++) {
+            count[s.charAt(right) - 'a']++;
+
+            while (count[0] &gt; 0 &amp;&amp; count[1] &gt; 0 &amp;&amp; count[2] &gt; 0) {
+                // All three characters are in the window
+                res += s.length() - right; // count of substrings from left to end
+                count[s.charAt(left) - 'a']--;
+                left++;
+            }
+        }
+
+        return res;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution4">
+    <h3>1367. Linked List in Binary Tree<a href="#question4" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/linked-list-in-binary-tree/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public boolean isSubPath(ListNode head, TreeNode root) {
+        if (root == null) return false;
+        // Check if list starts here, or try in left/right subtree
+        return dfs(head, root) || isSubPath(head, root.left) || isSubPath(head, root.right);
+    }
+
+    private boolean dfs(ListNode head, TreeNode node) {
+        if (head == null) return true;  // reached end of list successfully
+        if (node == null) return false; // tree path ended before list did
+        if (node.val != head.val) return false;
+        // Try to match the next list node with left or right subtree
+        return dfs(head.next, node.left) || dfs(head.next, node.right);
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution5">
+    <h3>1371. Find the Longest Substring Containing Vowels in Even Counts<a href="#question5" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/find-the-longest-substring-containing-vowels-in-even-counts/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public int findTheLongestSubstring(String s) {
+        // Initialize the map to store the first occurrence of each bitmask
+        Map&lt;Integer, Integer&gt; map = new HashMap&lt;&gt;();
+        map.put(0, -1);  // Initial condition to handle the case where we start with a valid substring from index 0
+        
+        int maxLen = 0;
+        int bitmask = 0;
+        // Iterate through the string
+        for (int i = 0; i &lt; s.length(); i++) {
+            char c = s.charAt(i);
+            // Update bitmask depending on whether the current character is a vowel
+            if (c == 'a') bitmask ^= (1 &lt;&lt; 0);
+            else if (c == 'e') bitmask ^= (1 &lt;&lt; 1);
+            else if (c == 'i') bitmask ^= (1 &lt;&lt; 2);
+            else if (c == 'o') bitmask ^= (1 &lt;&lt; 3);
+            else if (c == 'u') bitmask ^= (1 &lt;&lt; 4);
+            
+            // If we've already seen this bitmask, calculate the length of the substring
+            if (map.containsKey(bitmask)) {
+                maxLen = Math.max(maxLen, i - map.get(bitmask));
+            } else {
+                // Otherwise, store the first occurrence of this bitmask
+                map.put(bitmask, i);
+            }
+
+            // Consider the case where we change the parity of one vowel, 
+            // we check all 5 possible bitmask flips to handle such cases.
+            for (int j = 0; j &lt; 5; j++) {
+                int newBitmask = bitmask ^ (1 &lt;&lt; j);
+                if (map.containsKey(newBitmask)) {
+                    maxLen = Math.max(maxLen, i - map.get(newBitmask));
+                }
+            }
+        }
+        
+        return maxLen;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution6">
+    <h3>1381. Design a Stack With Increment Operation<a href="#question6" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/design-a-stack-with-increment-operation/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class CustomStack {
+    private List&lt;Integer&gt; stack;
+    private int[] inc;  // To track the increments for each element in the stack.
+
+    public CustomStack(int maxSize) {
+        stack = new ArrayList&lt;&gt;();
+        inc = new int[maxSize];
+    }
+
+    // Push x onto the stack
+    public void push(int x) {
+        stack.add(x);
+    }
+
+    // Pop the top element from the stack
+    public int pop() {
+        if (stack.isEmpty()) return -1;
+        
+        int index = stack.size() - 1;
+        int value = stack.get(index) + inc[index];  // Apply increment to the popped element
+        
+        // If there's an element below the current element, we propagate the increment.
+        if (index &gt; 0) {
+            inc[index - 1] += inc[index];  // Accumulate the increment to the next element.
+        }
+
+        // Remove the top element and reset its increment
+        stack.remove(index);
+        inc[index] = 0;
+        return value;
+    }
+
+    // Increment the bottom k elements by val
+    public void increment(int k, int val) {
+        int limit = Math.min(k, stack.size()) - 1;  // Apply the increment to the bottom k elements
+        if (limit &gt;= 0) {
+            inc[limit] += val;  // Increment the k-th bottom element (adjust index for 0-based)
+        }
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution7">
+    <h3>1405. Longest Happy String<a href="#question7" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/longest-happy-string/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.*;
+
+class Solution {
+    public String longestDiverseString(int a, int b, int c) {
+        // Use a max heap (priority queue) to store the characters and their counts
+        PriorityQueue&lt;int[]&gt; maxHeap = new PriorityQueue&lt;&gt;((x, y) -&gt; y[1] - x[1]);
+        
+        // Initialize the heap with the available characters and their counts
+        if (a &gt; 0) maxHeap.add(new int[]{'a', a});
+        if (b &gt; 0) maxHeap.add(new int[]{'b', b});
+        if (c &gt; 0) maxHeap.add(new int[]{'c', c});
+        
+        StringBuilder result = new StringBuilder();
+        
+        while (!maxHeap.isEmpty()) {
+            int[] first = maxHeap.poll(); // Get the character with the highest remaining count
+            int[] second = maxHeap.isEmpty() ? null : maxHeap.peek(); // Get the next most frequent character
+            
+            // Add the first character to the result string
+            if (result.length() &gt;= 2 &amp;&amp; result.charAt(result.length() - 1) == first[0] &amp;&amp; result.charAt(result.length() - 2) == first[0]) {
+                if (second == null) break; // If no valid character is available, exit
+                first = maxHeap.poll(); // Remove the first character and pick the second most frequent character
+            }
+            
+            // Append the first character
+            result.append((char) first[0]);
+            first[1]--; // Decrease its count
+            
+            // If it still has occurrences, push it back into the heap
+            if (first[1] &gt; 0) {
+                maxHeap.add(first);
+            }
+            
+            // Optionally, add the second character
+            if (second != null &amp;&amp; second[1] &gt; 0) {
+                result.append((char) second[0]);
+                second[1]--;
+                if (second[1] &gt; 0) {
+                    maxHeap.add(second);
+                }
+            }
+        }
+        
+        return result.toString();
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution8">
+    <h3>1423. Maximum Points You Can Obtain from Cards<a href="#question8" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public int maxScore(int[] cardsPoints, int k) {
+        int n = cardsPoints.length;
+        
+        // Step 1: Calculate the total sum of all cards
+        int totalSum = 0;
+        for (int point : cardsPoints) {
+            totalSum += point;
+        }
+        
+        // Step 2: Use sliding window to find the minimum sum of n - k cards
+        int windowSize = n - k;
+        int currentWindowSum = 0;
+        
+        // Initialize the window sum with the sum of the first window of size (n - k)
+        for (int i = 0; i &lt; windowSize; i++) {
+            currentWindowSum += cardsPoints[i];
+        }
+        
+        // Step 3: Slide the window over the array to find the minimum sum of n - k consecutive cards
+        int minWindowSum = currentWindowSum;
+        for (int i = windowSize; i &lt; n; i++) {
+            // Slide the window by subtracting the element that is leaving the window and adding the one that is entering
+            currentWindowSum += cardsPoints[i] - cardsPoints[i - windowSize];
+            minWindowSum = Math.min(minWindowSum, currentWindowSum);
+        }
+        
+        // Step 4: The maximum score is the total sum minus the minimum sum of the (n - k) cards
+        return totalSum - minWindowSum;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution9">
+    <h3>1438. Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit<a href="#question9" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.Deque;
+import java.util.LinkedList;
+
+class Solution {
+    public int longestSubarray(int[] nums, int limit) {
+        // Deques to store indices of the maximum and minimum elements in the window
+        Deque&lt;Integer&gt; maxDeque = new LinkedList&lt;&gt;();
+        Deque&lt;Integer&gt; minDeque = new LinkedList&lt;&gt;();
+        
+        int start = 0;
+        int maxLength = 0;
+
+        // Traverse the array with the end pointer
+        for (int end = 0; end &lt; nums.length; end++) {
+            // Maintain the max deque (elements in decreasing order)
+            while (!maxDeque.isEmpty() &amp;&amp; nums[maxDeque.peekLast()] &lt;= nums[end]) {
+                maxDeque.pollLast();
+            }
+            maxDeque.offerLast(end);
+            
+            // Maintain the min deque (elements in increasing order)
+            while (!minDeque.isEmpty() &amp;&amp; nums[minDeque.peekLast()] &gt;= nums[end]) {
+                minDeque.pollLast();
+            }
+            minDeque.offerLast(end);
+            
+            // Ensure that the current window is valid
+            while (nums[maxDeque.peekFirst()] - nums[minDeque.peekFirst()] &gt; limit) {
+                // Shrink the window from the left
+                start++;
+                
+                // Remove the element at the start from deques if it is out of the window
+                if (maxDeque.peekFirst() &lt; start) {
+                    maxDeque.pollFirst();
+                }
+                if (minDeque.peekFirst() &lt; start) {
+                    minDeque.pollFirst();
+                }
+            }
+            
+            // Calculate the max length of valid subarray
+            maxLength = Math.max(maxLength, end - start + 1);
+        }
+        
+        return maxLength;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution10">
+    <h3>1492. The kth Factor of n<a href="#question10" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/the-kth-factor-of-n/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public int kthFactor(int n, int k) {
+        // List to store the factors of n
+        List&lt;Integer&gt; factors = new ArrayList&lt;&gt;();
+        
+        // Iterate over all numbers from 1 to sqrt(n)
+        for (int i = 1; i * i &lt;= n; i++) {
+            if (n % i == 0) { // If i is a factor of n
+                factors.add(i); // Add i as a factor
+                
+                if (i != n / i) { // Avoid adding the square root twice
+                    factors.add(n / i); // Add the corresponding factor n / i
+                }
+            }
+        }
+        
+        // Sort the factors in ascending order
+        Collections.sort(factors);
+        
+        // If there are at least k factors, return the k-th one (1-based index)
+        if (k &lt;= factors.size()) {
+            return factors.get(k - 1);
+        }
+        
+        // If there are less than k factors, return -1
+        return -1;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution11">
+    <h3>1497. Check If Array Pairs Are Divisible by k<a href="#question11" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.HashMap;
+
+class Solution {
+    public boolean canArrange(int[] arr, int k) {
+        // Map to store the count of remainders
+        HashMap&lt;Integer, Integer&gt; remainderCount = new HashMap&lt;&gt;();
+        
+        // Count the remainder of each element when divided by k
+        for (int num : arr) {
+            int remainder = ((num % k) + k) % k;  // Ensure non-negative remainders
+            remainderCount.put(remainder, remainderCount.getOrDefault(remainder, 0) + 1);
+        }
+
+        // Check the conditions for each remainder group
+        for (int remainder : remainderCount.keySet()) {
+            int count = remainderCount.get(remainder);
+            if (remainder == 0) {
+                // For remainder 0, we need an even count
+                if (count % 2 != 0) return false;
+            } else if (remainder * 2 == k) {
+                // For remainder k/2 (only when k is even), we need an even count
+                if (count % 2 != 0) return false;
+            } else {
+                // For other remainders, the count of remainder r should match the count of remainder (k - r)
+                if (remainderCount.getOrDefault(k - remainder, 0) != count) {
+                    return false;
+                }
+            }
+        }
+
+        return true;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution12">
+    <h3>1509. Minimum Difference Between Largest and Smallest Value in Three Moves<a href="#question12" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/minimum-difference-between-largest-and-smallest-value-in-three-moves/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.Arrays;
+
+class Solution {
+    public int minDifference(int[] nums) {
+        int n = nums.length;
+        
+        // If there are fewer than or equal to 3 elements, we can make the difference 0.
+        if (n &lt;= 4) return 0;
+        
+        // Sort the array
+        Arrays.sort(nums);
+        
+        // We need to check the following 4 possible configurations:
+        // 1. Decrease the largest 3, check difference of nums[3] and nums[n-1]
+        // 2. Decrease the largest 2 and the smallest 1, check difference of nums[2] and nums[n-2]
+        // 3. Decrease the largest 1 and the smallest 2, check difference of nums[1] and nums[n-3]
+        // 4. Decrease the smallest 3, check difference of nums[0] and nums[n-4]
+        
+        int result = Integer.MAX_VALUE;
+        
+        // Compare all 4 configurations
+        result = Math.min(result, nums[n-4] - nums[0]); // 3 largest removed
+        result = Math.min(result, nums[n-3] - nums[1]); // 2 largest and 1 smallest removed
+        result = Math.min(result, nums[n-2] - nums[2]); // 1 largest and 2 smallest removed
+        result = Math.min(result, nums[n-1] - nums[3]); // 3 smallest removed
+        
+        return result;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution13">
+    <h3>1590. Make Sum Divisible by P<a href="#question13" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/make-sum-divisible-by-p/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.HashMap;
+
+class Solution {
+    public int minSubarray(int[] nums, int p) {
+        int totalSum = 0;
+        for (int num : nums) {
+            totalSum += num;
+        }
+        
+        int remainder = totalSum % p;
+        
+        // If the total sum is already divisible by p, no removal is needed
+        if (remainder == 0) {
+            return 0;
+        }
+        
+        // HashMap to store the prefix sum modulo p
+        HashMap&lt;Integer, Integer&gt; prefixMap = new HashMap&lt;&gt;();
+        prefixMap.put(0, -1);  // To handle case where a subarray starts from the beginning
+        int prefixSum = 0;
+        int result = Integer.MAX_VALUE;
+        
+        for (int i = 0; i &lt; nums.length; i++) {
+            prefixSum += nums[i];
+            int mod = (prefixSum % p + p) % p;  // To handle negative values of prefixSum
+            
+            // We want (prefixSum - remainder) % p to be equal to the mod
+            if (prefixMap.containsKey((mod - remainder + p) % p)) {
+                result = Math.min(result, i - prefixMap.get((mod - remainder + p) % p));
+            }
+            
+            // Store the first occurrence of this mod value
+            prefixMap.put(mod, i);
+        }
+        
+        // If no valid subarray found, return -1
+        return result == Integer.MAX_VALUE ? -1 : result;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution14">
+    <h3>1593. Split a String Into the Max Number of Unique Substrings<a href="#question14" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/split-a-string-into-the-max-number-of-unique-substrings/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.HashSet;
+import java.util.Set;
+
+class Solution {
+    public int maxUniqueSplit(String s) {
+        return backtrack(s, 0, new HashSet&lt;&gt;());
+    }
+
+    private int backtrack(String s, int start, Set&lt;String&gt; seen) {
+        // If we've reached the end of the string, return the number of substrings we have
+        if (start == s.length()) {
+            return 0;
+        }
+        
+        int maxCount = 0;
+
+        // Try every possible substring starting from `start`
+        for (int i = start + 1; i &lt;= s.length(); i++) {
+            String substring = s.substring(start, i);
+            
+            // If the substring is not in the set, we can add it and continue to the next substring
+            if (!seen.contains(substring)) {
+                seen.add(substring);
+                maxCount = Math.max(maxCount, 1 + backtrack(s, i, seen));
+                seen.remove(substring);  // Backtrack
+            }
+        }
+
+        return maxCount;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution15">
+    <h3>1631. Path With Minimum Effort<a href="#question15" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/path-with-minimum-effort/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.*;
+
+class Solution {
+    public int minimumEffortPath(int[][] heights) {
+        int m = heights.length;
+        int n = heights[0].length;
+        
+        // Directions: up, down, left, right
+        int[] dirs = {-1, 0, 1, 0, -1, 0};
+        
+        // Binary search to find the minimum maximum difference in heights
+        int left = 0, right = 1000000;
+        while (left &lt; right) {
+            int mid = left + (right - left) / 2;
+            if (canReach(heights, m, n, mid, dirs)) {
+                right = mid;  // Try smaller max effort
+            } else {
+                left = mid + 1;  // Increase the max effort
+            }
+        }
+        return left;
+    }
+
+    // BFS to check if we can reach the bottom-right corner with the given maxEffort
+    private boolean canReach(int[][] heights, int m, int n, int maxEffort, int[] dirs) {
+        boolean[][] visited = new boolean[m][n];
+        Queue&lt;int[]&gt; queue = new LinkedList&lt;&gt;();
+        queue.offer(new int[]{0, 0}); // Start at the top-left corner
+        visited[0][0] = true;
+        
+        while (!queue.isEmpty()) {
+            int[] curr = queue.poll();
+            int x = curr[0], y = curr[1];
+            
+            // If we've reached the bottom-right corner, return true
+            if (x == m - 1 &amp;&amp; y == n - 1) {
+                return true;
+            }
+            
+            // Explore the 4 directions
+            for (int i = 0; i &lt; 4; i++) {
+                int nx = x + dirs[i], ny = y + dirs[i + 1];
+                
+                // Check if the new position is within bounds and not visited
+                if (nx &gt;= 0 &amp;&amp; nx &lt; m &amp;&amp; ny &gt;= 0 &amp;&amp; ny &lt; n &amp;&amp; !visited[nx][ny]) {
+                    // If the height difference is within the allowed maxEffort, visit the node
+                    if (Math.abs(heights[x][y] - heights[nx][ny]) &lt;= maxEffort) {
+                        visited[nx][ny] = true;
+                        queue.offer(new int[]{nx, ny});
+                    }
+                }
+            }
+        }
+        
+        return false;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution16">
+    <h3>1642. Furthest Building You Can Reach<a href="#question16" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/furthest-building-you-can-reach/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.*;
+
+class Solution {
+    public int furthestBuilding(int[] heights, int bricks, int ladders) {
+        // Min-heap to store the differences between heights where bricks are used
+        PriorityQueue&lt;Integer&gt; heap = new PriorityQueue&lt;&gt;();
+        
+        int n = heights.length;
+        
+        // Iterate through the buildings
+        for (int i = 0; i &lt; n - 1; i++) {
+            // Calculate the difference in height between current building and next
+            int diff = heights[i + 1] - heights[i];
+            
+            // If we need to climb up
+            if (diff &gt; 0) {
+                // Add this climb to the heap
+                heap.offer(diff);
+                
+                // If we have more climbs than ladders, use bricks for the smallest climbs
+                if (heap.size() &gt; ladders) {
+                    // Remove the smallest climb and use bricks instead
+                    bricks -= heap.poll();
+                }
+                
+                // If we can't afford the climb with bricks, return the current building index
+                if (bricks &lt; 0) {
+                    return i;
+                }
+            }
+        }
+        
+        // If we managed to go through all the buildings, return the last building index
+        return n - 1;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution17">
+    <h3>1650 - Lowest Common Ancestor of a Binary Tree III<a href="#question17" class="goToIndex">goToIndex</a><a href="https://leetcode.ca/2020-06-06-1650-Lowest-Common-Ancestor-of-a-Binary-Tree-III/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public TreeNode lowestCommonAncestor(TreeNode p, TreeNode q) {
+        // To track the parent nodes of p and q
+        Set&lt;TreeNode&gt; ancestors = new HashSet&lt;&gt;();
+        
+        // Traverse up from p and add all its ancestors to the set
+        while (p != null) {
+            ancestors.add(p);
+            p = p.parent;  // Assuming a `parent` pointer is available in the TreeNode class
+        }
+        
+        // Traverse up from q and the first ancestor of q that appears in the set is the LCA
+        while (q != null) {
+            if (ancestors.contains(q)) {
+                return q;  // This is the LCA of p and q
+            }
+            q = q.parent;  // Assuming a `parent` pointer is available in the TreeNode class
+        }
+        
+        return null;  // If no common ancestor is found, return null
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution18">
+    <h3>1658. Minimum Operations to Reduce X to Zero<a href="#question18" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public int minOperations(int[] nums, int x) {
+        int total_sum = 0;
+        for (int num : nums) {
+            total_sum += num;
+        }
+        
+        // If total sum is less than x, it's impossible to reduce x to zero
+        if (total_sum &lt; x) {
+            return -1;
+        }
+        
+        // The target subarray sum we are looking for
+        int target = total_sum - x;
+        
+        // Sliding window to find the longest subarray with sum = target
+        int left = 0, current_sum = 0, max_len = -1;
+        
+        for (int right = 0; right &lt; nums.length; right++) {
+            current_sum += nums[right];
+            
+            // Shrink the window if the current sum exceeds the target
+            while (current_sum &gt; target) {
+                current_sum -= nums[left++];
+            }
+            
+            // If the current sum equals the target, update max_len
+            if (current_sum == target) {
+                max_len = Math.max(max_len, right - left + 1);
+            }
+        }
+        
+        // If max_len is still -1, it means no subarray with the target sum exists
+        if (max_len == -1) {
+            return -1;
+        }
+        
+        // The minimum number of operations is the total length of the array minus the length of the longest valid subarray
+        return nums.length - max_len;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution19">
+    <h3>1696. Jump Game VI<a href="#question19" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/jump-game-vi/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.Deque;
+import java.util.LinkedList;
+
+class Solution {
+    public int maxResult(int[] nums, int k) {
+        int n = nums.length;
+        int[] dp = new int[n];
+        dp[0] = nums[0];
+        
+        // Deque will store the indices of the dp array elements
+        // and help maintain the sliding window maximum
+        Deque&lt;Integer&gt; deque = new LinkedList&lt;&gt;();
+        deque.add(0);
+        
+        for (int i = 1; i &lt; n; i++) {
+            // Remove indices that are out of the window
+            while (!deque.isEmpty() &amp;&amp; deque.peekFirst() &lt; i - k) {
+                deque.pollFirst();
+            }
+            
+            // The maximum dp value from the previous k elements
+            dp[i] = nums[i] + dp[deque.peekFirst()];
+            
+            // Maintain deque: remove elements that are less than current dp[i]
+            // since they will never be needed again
+            while (!deque.isEmpty() &amp;&amp; dp[deque.peekLast()] &lt;= dp[i]) {
+                deque.pollLast();
+            }
+            
+            // Add the current index to the deque
+            deque.addLast(i);
+        }
+        
+        // The result is the maximum score achieved at the last index
+        return dp[n - 1];
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution20">
+    <h3>1743. Restore the Array From Adjacent Pairs 🌱(using set won't work because the initial adjacency will no longer exist)<a href="#question20" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/restore-the-array-from-adjacent-pairs/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.*;
+
+class Solution {
+    public int[] restoreArray(int[][] pairs) {
+        // Step 1: Build an adjacency list
+        Map&lt;Integer, List&lt;Integer&gt;&gt; graph = new HashMap&lt;&gt;();
+        
+        // Create the graph from pairs
+        for (int[] pair : pairs) {
+            graph.putIfAbsent(pair[0], new ArrayList&lt;&gt;());
+            graph.putIfAbsent(pair[1], new ArrayList&lt;&gt;());
+            graph.get(pair[0]).add(pair[1]);
+            graph.get(pair[1]).add(pair[0]);
+        }
+        
+        // Step 2: Find the starting point (node with degree 1)
+        int start = -1;
+        for (int node : graph.keySet()) {
+            if (graph.get(node).size() == 1) {
+                start = node;
+                break;
+            }
+        }
+        
+        // Step 3: Perform a DFS to restore the array
+        List&lt;Integer&gt; result = new ArrayList&lt;&gt;();
+        Set&lt;Integer&gt; visited = new HashSet&lt;&gt;();
+        dfs(start, graph, visited, result);
+        
+        // Convert the list to an array and return
+        int[] restoredArray = new int[result.size()];
+        for (int i = 0; i &lt; result.size(); i++) {
+            restoredArray[i] = result.get(i);
+        }
+        
+        return restoredArray;
+    }
+    
+    private void dfs(int node, Map&lt;Integer, List&lt;Integer&gt;&gt; graph, Set&lt;Integer&gt; visited, List&lt;Integer&gt; result) {
+        visited.add(node);
+        result.add(node);
+        
+        for (int neighbor : graph.get(node)) {
+            if (!visited.contains(neighbor)) {
+                dfs(neighbor, graph, visited, result);
+            }
+        }
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution21">
+    <h3>1813. Sentence Similarity III<a href="#question21" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/sentence-similarity-iii/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">public class Solution {
+    public boolean areSentencesSimilar(String sentence1, String sentence2) {
+        String[] s1 = sentence1.split(" ");
+        String[] s2 = sentence2.split(" ");
+
+        int m = s1.length;
+        int n = s2.length;
+
+        // Ensure s1 is the longer sentence
+        if (m &lt; n) return areSentencesSimilar(sentence2, sentence1);
+
+        int left = 0;  // Match from the beginning
+        while (left &lt; n &amp;&amp; s1[left].equals(s2[left])) {
+            left++;
+        }
+
+        int right = 0; // Match from the end
+        while (right &lt; n - left &amp;&amp; s1[m - 1 - right].equals(s2[n - 1 - right])) {
+            right++;
+        }
+
+        // If total matched words (from both ends) equals the length of the shorter sentence
+        return left + right == n;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution22">
+    <h3>1823. Find the Winner of the Circular Game 🌱(Josephus problem)<a href="#question22" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/find-the-winner-of-the-circular-game/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution1 {
+    public int findTheWinner(int n, int k) {
+        return helper(n, k) + 1;
+    }
+
+    private int helper(int n, int k) {
+        if (n == 1) return 0;
+        return (helper(n - 1, k) + k) % n;
+    }
+}
+
+class Solution2 {
+    public int findTheWinner(int n, int k) {
+        int winner = 0; // 0-based index
+        for (int i = 2; i &lt;= n; i++) {
+            winner = (winner + k) % i;
+        }
+        return winner + 1; // convert to 1-based index
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution23">
+    <h3>1834. Single-Threaded CPU 🌱🌱🌱 (Sorting array + priority queue, difficult while loop, check code)<a href="#question23" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/single-threaded-cpu/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">/*
+Sorting all the tasks by duration and taking one by one is wrong
+Because, we only need to take the tasks which start on or before the
+current time(cpu is working during up to this time)
+then sort those tasks by duration else by index (even if a task's start
+time is earlier than the current time, only the shortest duration tasks
+will be picked up among to currently queued tasks)
+
+Now, pick the shortest (else smallest index) tasks from the group of
+queued tasks.
+
+ */
+class Solution {
+    private static class Task implements Comparable&lt;Task&gt;{
+        int start, duration, index;
+        Task(int s, int d, int i) {
+            start=  s;
+            duration = d;
+            index = i;
+        }
+
+        @Override
+        public int compareTo(Task other) {
+            if(this.duration == other.duration) {
+                return this.index - other.index;
+            }
+            return this.duration - other.duration;
+        }
+    }
+    public int[] getOrder(int[][] tasks) {
+        int n = tasks.length;
+        Task[] taskList = new Task[n];
+        for(int i = 0; i&lt;n; i++) {
+            taskList[i] = new Task(tasks[i][0], tasks[i][1], i);
+        }
+
+        Arrays.sort(taskList, (a,b) -&gt; {
+            if(a.start == b.start)return a.compareTo(b);
+            return a.start - b.start;
+        });
+
+        PriorityQueue&lt;Task&gt; pq = new PriorityQueue&lt;&gt;();
+
+        long time = 0;
+        int idx = 0, j = 0;
+        int[] answer = new int[n];
+        while (idx &lt; n || !pq.isEmpty()) {
+            while (idx &lt; n &amp;&amp; taskList[idx].start &lt;= time) {
+                pq.add(taskList[idx++]);
+            }
+
+            if (!pq.isEmpty()) {
+                Task curr = pq.poll();
+                time += curr.duration;
+                answer[j++] = curr.index;
+            } else if (idx &lt; n) {
+                time = taskList[idx].start;
+            }
+        }
+
+        //not working for some reason. check it
+//        long time = 0;
+//        int idx = 0, j = 0;
+//        int[] answer = new int[
+//        while (idx &lt; n || !pq.isEmpty()) {
+//            while (idx &lt; n &amp;&amp; taskList[idx].start &lt;= time) {
+//                pq.add(taskList[idx++]);
+//            }
+//
+//            if (!pq.isEmpty()) {
+//                Task curr = pq.poll();
+//                time += curr.duration;
+//                answer[j++] = curr.index;
+//            } else if (idx &lt; n) {
+//                time = taskList[idx].start;
+//            }
+//        }
+
+        return answer;
+    }
+}</code></pre>
+   </div>
+   <div class="solution" id="solution24">
+    <h3>1838. Frequency of the Most Frequent Element🌱🌱🌱🌱🌱(Very good loop and clean code, check code)<a href="#question24" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/frequency-of-the-most-frequent-element/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">/*
+Imagine side view of stair case with each step having different 
+horizontal and vertical lengths.
+
+we need to fill the air in the box formed by (i,j)
+i.e rectangle formed by (nums[j] - nums[i])*(j - i + 1)
+with k blocks.
+
+ */
+class Solution {
+    public int maxFrequency(int[] nums, int k) {
+        Arrays.sort(nums);
+        long total = 0;
+        int left = 0, result = 0;
+
+        for (int right = 0; right &lt; nums.length; right++) {
+            total += nums[right];
+
+            // Check if total operations exceed k
+            while ((long) nums[right] * (right - left + 1) - total &gt; k) {
+                total -= nums[left];
+                left++;
+            }
+
+            result = Math.max(result, right - left + 1);
+        }
+        /*
+        The following won't work because, when the left pointer changes value
+        (steps up from current value to the next greater value), the value
+        that needed to be subtracted is (nums[left] - nums[leftPrevious)*(right - left + 1)
+        and that too only once which makes the calculation more complex.
+         */
+
+//        for(; right &lt; nums.length; right++) {
+//            total += (nums[right] - nums[left]);
+//
+//            int leftVal = nums[left];
+//            while((nums[right] - nums[left])*(left - right + 1) - total &gt; k) {
+//                total -= (nums[left] - leftVal)*(right - left);
+//                left++;
+//            }
+//
+//            answer = Integer.max(answer, right - left + 1);
+//        }
+
+        return result;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution25">
+    <h3>1845. Seat Reservation Manager🌱 (Design)<a href="#question25" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/seat-reservation-manager/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.PriorityQueue;
+
+public class SeatManager {
+    private PriorityQueue&lt;Integer&gt; availableSeats;
+    private int nextSeat;
+
+    public SeatManager(int n) {
+        availableSeats = new PriorityQueue&lt;&gt;();
+        nextSeat = 1;
+    }
+
+    public int reserve() {
+        if (!availableSeats.isEmpty()) {
+            return availableSeats.poll(); // Reuse the smallest unreserved seat
+        }
+        return nextSeat++; // Assign the next available seat
+    }
+
+    public void unreserve(int seatNumber) {
+        availableSeats.offer(seatNumber); // Make this seat available again
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution26">
+    <h3>1861. Rotating the Box🌱(check code)<a href="#question26" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/rotating-the-box/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">public class Solution {
+    public char[][] rotateTheBox(char[][] box) {
+        int m = box.length;
+        int n = box[0].length;
+
+        // First, simulate gravity for each row
+        for (int i = 0; i &lt; m; i++) {
+            int empty = n - 1; // pointer to place stone
+
+            for (int j = n - 1; j &gt;= 0; j--) {
+                if (box[i][j] == '*') {
+                    empty = j - 1; // reset empty spot after obstacle
+                } else if (box[i][j] == '#') {
+                    box[i][j] = '.';
+                    box[i][empty] = '#';
+                    empty--;
+                }
+            }
+        }
+
+        // Now rotate the box 90 degrees clockwise
+        char[][] rotated = new char[n][m];
+        for (int i = 0; i &lt; m; i++) {
+            for (int j = 0; j &lt; n; j++) {
+                rotated[j][m - 1 - i] = box[i][j];
+            }
+        }
+
+        return rotated;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution27">
+    <h3>1942. The Number of the Smallest Unoccupied Chair 🌱🌱🌱<a href="#question27" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/the-number-of-the-smallest-unoccupied-chair/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">/*
+Sorting List&lt;arrival, index&gt; by arrival and
+sorting List&lt;leaving&gt; by leaving
+and doing
+int chair = 0;
+int i = 0, j = 0;
+while(i&lt;n) {
+    if(arrival[i][0] &lt; leaving[j]) {
+        if(arrival[i][1] == targetFriend)return chair;
+        chair++;   
+        i++;
+    } else {
+        chair--;
+        j++;
+    }
+}
+won't work because, if a person leaves, there are gaps in seating
+and the gaps are not filled by the people sitting right to the gaps.
+ */
+class Solution {
+    public int smallestChair(int[][] times, int targetFriend) {
+        int n = times.length;
+
+        // Add index to each time entry
+        for (int i = 0; i &lt; n; i++) {
+            times[i] = new int[] { times[i][0], times[i][1], i };
+        }
+
+        // Sort by arrival time
+        Arrays.sort(times, Comparator.comparingInt(a -&gt; a[0]));
+
+        // Min-heaps
+        PriorityQueue&lt;Integer&gt; availableChairs = new PriorityQueue&lt;&gt;();
+        PriorityQueue&lt;int[]&gt; occupied = new PriorityQueue&lt;&gt;((a, b) -&gt; a[0] - b[0]); // [leaveTime, chair]
+
+        int nextChair = 0;
+
+        for (int[] t : times) {
+            int arrival = t[0], leaving = t[1], idx = t[2];
+
+            // Free up chairs from people who already left
+            while (!occupied.isEmpty() &amp;&amp; occupied.peek()[0] &lt;= arrival) {
+                availableChairs.offer(occupied.poll()[1]);
+            }
+
+            // Assign chair
+            int chair;
+            if (!availableChairs.isEmpty()) {
+                chair = availableChairs.poll();
+            } else {
+                chair = nextChair++;
+            }
+
+            // If it's the target friend, return the chair
+            if (idx == targetFriend) return chair;
+
+            // Occupy the chair until this friend leaves
+            occupied.offer(new int[] { leaving, chair });
+        }
+
+        return -1; // Should never reach here
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution28">
+    <h3>1963. Minimum Number of Swaps to Make the String Balanced 🌱🌱<a href="#question28" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">/*
+In general
+In a balanced bracket string
+_________[[[____]]]_____[[__]] and so on ...dig.1
+=&gt; [[[]]][[]]
+where a whole ___ represents balanced
+in dig., name them bracket parts 
+[[[ -&gt; 1
+]]] -&gt; 2
+[[ -&gt; 3
+]] -&gt; 4
+swapping any brackets between 1 and two won't make it unbalance (unless the last ones are swapped)
+swapping any brackets between 2 and 3 won't make it unbalanced
+swapping 1 and 4 will make it unbalanced.
+
+By the way, the above is very complex but for this solution only see this
+
+if the string is unbalanced, it will become
+
+
+______]]]]_____[[[[
+and the minimal way to balance is to swap the extreme ends of the unbalanced
+brackets which is kill 4 brackets in one swap
+hence answer == (extra + 1)/2
+
+ */
+class Solution {
+    public int minSwaps(String s) {
+        int balance = 0, extra = 0;
+        for(char c : s.toCharArray()) {
+            if(c == '[')balance++;
+            else {
+                if(balance &gt; 0)balance--;
+                else extra++;
+            }
+        }
+        return (extra + 1)/2;
+    }
+}</code></pre>
+   </div>
+   <div class="solution" id="solution29">
+    <h3>1975. Maximum Matrix Sum 🌱<a href="#question29" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/maximum-matrix-sum/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">public class Solution {
+    public long maxMatrixSum(int[][] matrix) {
+        int n = matrix.length;
+        long totalSum = 0;
+        int minAbs = Integer.MAX_VALUE;
+        int negativeCount = 0;
+
+        for (int[] row : matrix) {
+            for (int val : row) {
+                totalSum += Math.abs(val);
+                if (val &lt; 0) negativeCount++;
+                minAbs = Math.min(minAbs, Math.abs(val));
+            }
+        }
+
+        // If there's an odd number of negatives, subtract twice the smallest absolute value
+        if (negativeCount % 2 == 1) {
+            totalSum -= 2 * minAbs;
+        }
+
+        return totalSum;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution30">
+    <h3>1976. Number of Ways to Arrive at Destination<a href="#question30" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">import java.util.*;
+
+public class Solution {
+    public int countPaths(int n, int[][] roads) {
+        final int MOD = 1000000007;
+
+        // Step 1: Create the graph using an adjacency list
+        List&lt;List&lt;int[]&gt;&gt; graph = new ArrayList&lt;&gt;();
+        for (int i = 0; i &lt; n; i++) {
+            graph.add(new ArrayList&lt;&gt;());
+        }
+
+        for (int[] road : roads) {
+            graph.get(road[0]).add(new int[] { road[1], road[2] });
+            graph.get(road[1]).add(new int[] { road[0], road[2] }); // Because the graph is undirected
+        }
+
+        // Step 2: Initialize the data structures for Dijkstra's algorithm
+        int[] dist = new int[n];
+        Arrays.fill(dist, Integer.MAX_VALUE);
+        dist[0] = 0;  // Distance to start node is 0
+
+        long[] ways = new long[n];
+        ways[0] = 1;  // There's 1 way to start at the source
+
+        // Step 3: Min-heap for Dijkstra's algorithm (distance, node)
+        PriorityQueue&lt;int[]&gt; pq = new PriorityQueue&lt;&gt;(Comparator.comparingInt(a -&gt; a[0]));
+        pq.offer(new int[] { 0, 0 });  // [distance, node]
+
+        // Step 4: Dijkstra's algorithm with path counting
+        while (!pq.isEmpty()) {
+            int[] current = pq.poll();
+            int currentDist = current[0];
+            int node = current[1];
+
+            // If the current distance is greater than the already found distance, skip it
+            if (currentDist &gt; dist[node]) continue;
+
+            // Explore neighbors
+            for (int[] neighbor : graph.get(node)) {
+                int nextNode = neighbor[0];
+                int time = neighbor[1];
+
+                // If we found a shorter path to `nextNode`
+                if (dist[node] + time &lt; dist[nextNode]) {
+                    dist[nextNode] = dist[node] + time;
+                    ways[nextNode] = ways[node];  // Reset number of ways to the new shortest path
+                    pq.offer(new int[] { dist[nextNode], nextNode });
+                }
+                // If the current path is equal to the shortest found so far
+                else if (dist[node] + time == dist[nextNode]) {
+                    ways[nextNode] = (ways[nextNode] + ways[node]) % MOD;  // Add the ways to get there
+                }
+            }
+        }
+
+        // The answer is the number of ways to reach the destination node n-1
+        return (int) ways[n - 1];
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution31">
+    <h3>2007. Find Original Array From Doubled Array<a href="#question31" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/find-original-array-from-doubled-array/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution1 {
+    public int[] findOriginalArray(int[] changed) {
+        if(changed.length%2 == 1)return new int[]{};
+        TreeMap&lt;Integer, Integer&gt; map = new TreeMap&lt;&gt;();
+        for(int i : changed)map.put(i, map.getOrDefault(i, 0) + 1);
+        int[] arr = new int[changed.length/2];
+        int j = 0;
+        for(int x : map.keySet()) {
+            if(map.get(x) == 0)continue;
+            int want = 2*x;
+            if(!map.containsKey(want) || map.get(x) &gt; map.get(want))return new int[]{};
+            map.put(want, map.get(want) - map.get(x));
+            int size = map.get(x);
+            while(size-- != 0)arr[j++] = x;
+        }
+        return arr;
+    }
+}
+
+
+class Solution2 {
+    public int[] findOriginalArray(int[] changed) {
+        int n = changed.length;
+        if(n%2 != 0)return new int[]{};
+
+        Map&lt;Integer, Integer&gt; map = new HashMap&lt;&gt;();
+        for(int i : changed)map.put(i, map.getOrDefault(i, 0) + 1);
+
+        int[] answer = new int[n/2];
+        int index = 0;
+        Arrays.sort(changed);
+        for(int i : changed) {
+            if(i == 0 &amp;&amp; map.get(i)%2 != 0)return new int[0];
+            if(map.get(i) == 0)continue;
+            if(!map.containsKey(i*2) || map.get(i*2) == 0)return new int[0];
+            answer[index++] = i;
+            map.put(i, map.get(i) - 1);
+            map.put(i*2, map.get(i*2) - 1);
+        }
+
+        return answer;
+    }
+}
+
+
+class Solution3 {
+    public int[] findOriginalArray(int[] changed) {
+        if (changed.length % 2 != 0) {
+            return new int[0]; // If the length is odd, it's impossible to form the original array
+        }
+
+        int n = changed.length / 2;
+        int[] original = new int[n];
+        Map&lt;Integer, Integer&gt; freqMap = new HashMap&lt;&gt;();
+
+        // Count frequencies of each element in changed array
+        for (int num : changed) {
+            freqMap.put(num, freqMap.getOrDefault(num, 0) + 1);
+        }
+
+        // Sort the changed array to try to form pairs from the smallest number
+        Arrays.sort(changed);
+
+        int index = 0;
+        for (int num : changed) {
+            if (freqMap.get(num) &gt; 0) {
+                // If there's no pair for the number, return an empty array
+                if (freqMap.getOrDefault(num * 2, 0) == 0) {
+                    return new int[0];
+                }
+
+                // Add to the original array and decrease counts for both num and num*2
+                original[index++] = num;
+                freqMap.put(num, freqMap.get(num) - 1);
+                freqMap.put(num * 2, freqMap.get(num * 2) - 1);
+            }
+        }
+
+        return original;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution32">
+    <h3>2018. Check if Word Can Be Placed In Crossword 🌱(Brute force)<a href="#question32" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/check-if-word-can-be-placed-in-crossword/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">public class Solution {
+    public boolean placeWordInCrossword(char[][] board, String word) {
+        int m = board.length;
+        int n = board[0].length;
+        String reversedWord = new StringBuilder(word).reverse().toString();
+
+        // Check horizontal placements (row by row) for both word and reversed word
+        for (int i = 0; i &lt; m; i++) {
+            for (int j = 0; j &lt;= n - word.length(); j++) {
+                if (canPlaceHorizontal(board, i, j, word) || canPlaceHorizontal(board, i, j, reversedWord)) {
+                    return true;
+                }
+            }
+        }
+
+        // Check vertical placements (column by column) for both word and reversed word
+        for (int j = 0; j &lt; n; j++) {
+            for (int i = 0; i &lt;= m - word.length(); i++) {
+                if (canPlaceVertical(board, i, j, word) || canPlaceVertical(board, i, j, reversedWord)) {
+                    return true;
+                }
+            }
+        }
+
+        return false;
+    }
+
+    // Check if word can be placed horizontally starting at (i, j)
+    private boolean canPlaceHorizontal(char[][] board, int i, int j, String word) {
+        // Ensure the word can fit in the horizontal space
+        for (int k = 0; k &lt; word.length(); k++) {
+            if (board[i][j + k] != ' ' &amp;&amp; board[i][j + k] != word.charAt(k)) {
+                return false;
+            }
+        }
+
+        // Ensure there's a boundary to the left of the word
+        if (j &gt; 0 &amp;&amp; board[i][j - 1] != '#') {
+            return false;
+        }
+
+        // Ensure there's a boundary to the right of the word
+        if (j + word.length() &lt; board[0].length &amp;&amp; board[i][j + word.length()] != '#') {
+            return false;
+        }
+
+        return true;
+    }
+
+    // Check if word can be placed vertically starting at (i, j)
+    private boolean canPlaceVertical(char[][] board, int i, int j, String word) {
+        // Ensure the word can fit in the vertical space
+        for (int k = 0; k &lt; word.length(); k++) {
+            if (board[i + k][j] != ' ' &amp;&amp; board[i + k][j] != word.charAt(k)) {
+                return false;
+            }
+        }
+
+        // Ensure there's a boundary above the word
+        if (i &gt; 0 &amp;&amp; board[i - 1][j] != '#') {
+            return false;
+        }
+
+        // Ensure there's a boundary below the word
+        if (i + word.length() &lt; board.length &amp;&amp; board[i + word.length()][j] != '#') {
+            return false;
+        }
+
+        return true;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution33">
+    <h3>2044. Count Number of Maximum Bitwise-OR Subsets<a href="#question33" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java"></code></pre>
+   </div>
+  </div>
+ </body>
+</html>
