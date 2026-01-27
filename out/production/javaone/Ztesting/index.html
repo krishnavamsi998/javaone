@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Code with Syntax Highlighting</title>
+
+    <!-- Include Prism.js CSS for syntax highlighting -->
+    <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism.css" rel="stylesheet" />
+
+    <!-- Include Prism.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+    <!-- Include Java language support for Prism -->
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-java.min.js"></script>
+</head>
+<body>
+<pre><code class="language-java">
+import java.util.HashSet;
+
+class Solution {
+    public int maxUniqueSplit(String s) {
+        return helper(s, 0, new HashSet<>());
+    }
+
+    private int helper(String s, int start, HashSet<String> seen) {
+        int maxCount = 0;
+        for (int i = start + 1; i <= s.length(); i++) {
+            String substr = s.substring(start, i);
+            if (!seen.contains(substr)) {
+                seen.add(substr);
+                maxCount = Math.max(maxCount, 1 + helper(s, i, seen));
+                seen.remove(substr);
+            }
+        }
+        return maxCount;
+    }
+}
+    </code></pre>
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Java Coding Solutions</title><!-- Include Prism.js CSS for syntax highlighting (dark theme) -->
+  <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-okaidia.css" rel="stylesheet"><!-- Include Prism.js library -->
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script><!-- Include Java language support for Prism -->
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-java.min.js"></script>
+  <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #161616;
+            color: white;
+        }
+
+        header {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .index, .solutions {
+            padding: 20px;
+        }
+
+        .index a {
+            display: inline-block;
+            padding: 10px;
+            margin: 5px 0;
+            color: #00bcd4;
+            text-decoration: none;
+            border-bottom: 1px solid #444;
+        }
+
+
+        .index a:hover {
+            background-color: #555;
+        }
+
+        .solution {
+            padding: 20px;
+            margin-top: 30px;
+            border-top: 2px solid #444;
+        }
+
+        .solution pre {
+            background-color: #282828;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+
+        .goToIndex {
+            display: inline-block;
+            margin-top: 10px;
+            margin-left: 10px;
+            padding: 5px 10px;
+            background-color: #00bcd4;
+            color: #121212;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .goToIndex:hover {
+            background-color: #008c9e;
+        }
+
+        hr {
+            border: 1px solid #444;
+        }
+        h4 a {
+            display: inline;
+            margin-right: 10px;  /* Add some space between the links if desired */
+        }
+
+<!--        html {-->
+<!--            scroll-behavior: smooth; /* For smooth scrolling behavior */-->
+<!--        }-->
+    </style>
+ </head>
+ <body>
+  <header>
+   Java Coding Solutions
+  </header>
+  <div class="index" id="index">
+   <h2>Index of Questions</h2><!--    <a href="#solution1">Question 1: Solution for Problem 1</a><a href="https://leetcode.com/problems/path-with-minimum-effort/description/" target="_blank">link</a><br>--> <!--    <a href="#solution1">Question 1: Solution for Problem 1</a><br>--> <!--    <a href="#solution2">Question 2: Solution for Problem 2</a><br>--> <!--    <a href="#solution3" id="question3">Question 3: Solution for Problem 3</a><br>--> <a href="#solution1" id="question1">question 1: 885. Spiral Matrix III</a><a href="https://leetcode.com/problems/spiral-matrix-iii/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution2" id="question2">question 2: 2149. Rearrange Array Elements by Sign</a><a href="https://leetcode.com/problems/rearrange-array-elements-by-sign/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution3" id="question3">question 3: 950. Reveal Cards In Increasing Order</a><a href="https://leetcode.com/problems/reveal-cards-in-increasing-order/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution4" id="question4">question 4: 1940 - Longest Common Subsequence Between Sorted Arrays</a><a href="https://leetcode.ca/2021-08-08-1940-Longest-Common-Subsequence-Between-Sorted-Arrays/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution5" id="question5">question 5: 2275. Largest Combination With Bitwise AND Greater Than Zero</a><a href="https://leetcode.com/problems/largest-combination-with-bitwise-and-greater-than-zero/description/" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br><a href="#solution6" id="question6">question 6: 366. Find Leaves of Binary Tree</a><a href="https://leetcode.ca/all/366.html" target="_blank" class="goToIndex" style="background-color: darkgreen;">link</a>
+   <br>
+  </div>
+  <div class="solutions" id="solutions">
+   <!--    <div class="solution" id="solution1">--> <!--        <h3>Solution 1: Problem 1 <a href="#index" class="goToIndex">goToIndex</a></h3>--> <!--        <pre><code class="language-java">--> <!--public class Solution1 {--> <!--    public static void main(String[] args) {--> <!--        System.out.println("Hello, World!");--> <!--    }--> <!--}--> <!--        </code></pre>--> <!--    </div>--> <!--    <hr>--> <!--    <div class="solution" id="solution2">--> <!--        <h3>Solution 2: Problem 2 <a href="#index" class="goToIndex">goToIndex</a></h3>--> <!--        <pre><code class="language-java">--> <!--public class Solution2 {--> <!--    public static void main(String[] args) {--> <!--        int sum = 0;--> <!--        for (int i = 1; i <= 10; i++) {--> <!--            sum += i;--> <!--        }--> <!--        System.out.println("Sum: " + sum);--> <!--    }--> <!--}--> <!--        </code></pre>--> <!--    </div>--> <!--    <hr>--> <!--    <div class="solution" id="solution3">--> <!--        <h3>Solution 3: Problem 3 <a href="#question3" class="goToIndex">goToIndex</a></h3>--> <!--        <pre><code class="language-java">--> <!--public class Solution3 {--> <!--    public static void main(String[] args) {--> <!--        String[] words = {"apple", "banana", "cherry"};--> <!--        for (String word : words) {--> <!--            System.out.println(word);--> <!--        }--> <!--    }--> <!--}--> <!--        </code></pre>--> <!--    </div>-->
+   <div class="solution" id="solution1">
+    <h3>885. Spiral Matrix III<a href="#question1" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/spiral-matrix-iii/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public int[][] spiralMatrixIII(int rows, int cols, int rStart, int cStart) {
+        int total = rows * cols;
+        int[][] result = new int[total][2];
+        int index = 0;
+
+        int len = 1; // number of steps in current direction
+        int r = rStart, c = cStart;
+
+        // Directions: right, down, left, up
+        int[][] directions = {{0, 1}, {1, 0}, {0, -1}, {-1, 0}};
+        int dir = 0; // start with right
+
+        result[index++] = new int[]{r, c};
+
+        while (index &lt; total) {
+            // Repeat for 2 directions with the same step length
+            for (int i = 0; i &lt; 2; i++) {
+                int[] d = directions[dir];
+                for (int j = 0; j &lt; len; j++) {
+                    r += d[0];
+                    c += d[1];
+                    if (r &gt;= 0 &amp;&amp; r &lt; rows &amp;&amp; c &gt;= 0 &amp;&amp; c &lt; cols) {
+                        result[index++] = new int[]{r, c};
+                    }
+                }
+                dir = (dir + 1) % 4; // turn to next direction
+            }
+            len++; // increase the step size every 2 turns
+        }
+
+        return result;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution2">
+    <h3>2149. Rearrange Array Elements by Sign<a href="#question2" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/rearrange-array-elements-by-sign/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">//This is a stable sort and the best know stable sort algorithm takes O(n^2) without extra space
+//So there is no solution with O(1) space complexity while keeping the time complexity to O(n)
+class Solution {
+    public int[] rearrangeArray(int[] nums) {
+        int n = nums.length;
+        int[] result = new int[n];
+
+        int posIndex = 0;
+        int negIndex = 1;
+
+        for (int num : nums) {
+            if (num &gt; 0) {
+                result[posIndex] = num;
+                posIndex += 2;
+            } else {
+                result[negIndex] = num;
+                negIndex += 2;
+            }
+        }
+
+        return result;
+    }
+}
+
+//If stable sort is not required, we can sort them in place
+
+class Solution2 {
+    public void rearrange(int[] nums) {
+        int i = 0, j = 0;
+        while (j &lt; nums.length) {
+            if ((i % 2 == 0 &amp;&amp; nums[j] &gt; 0) || (i % 2 == 1 &amp;&amp; nums[j] &lt; 0)) {
+                int temp = nums[i];
+                nums[i] = nums[j];
+                nums[j] = temp;
+                i++;
+            }
+            j++;
+        }
+    }
+
+}
+
+</code></pre>
+   </div>
+   <div class="solution" id="solution3">
+    <h3>950. Reveal Cards In Increasing Order<a href="#question3" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/reveal-cards-in-increasing-order/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public int[] deckRevealedIncreasing(int[] deck) {
+        Arrays.sort(deck);
+        Queue&lt;Integer&gt; q = new ArrayDeque&lt;&gt;();
+        for(int i = 0 ;i&lt;deck.length; i++) q.offer(i);
+        int[] answer = new int[deck.length];
+        for(int val : deck) {
+            int index = q.poll();
+            answer[index] = val;
+            if(!q.isEmpty())q.offer(q.poll());
+        }
+        return answer;
+    }
+}</code></pre>
+   </div>
+   <div class="solution" id="solution4">
+    <h3>1940 - Longest Common Subsequence Between Sorted Arrays<a href="#question4" class="goToIndex">goToIndex</a><a href="https://leetcode.ca/2021-08-08-1940-Longest-Common-Subsequence-Between-Sorted-Arrays/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public List&lt;Integer&gt; longestCommomSubsequence(int[][] arrays) {
+        Map&lt;Integer, Integer&gt; counter = new HashMap&lt;&gt;();
+        for (int[] array : arrays) {
+            for (int e : array) {
+                counter.put(e, counter.getOrDefault(e, 0) + 1);
+            }
+        }
+        int n = arrays.length;
+        List&lt;Integer&gt; res = new ArrayList&lt;&gt;();
+        for (Map.Entry&lt;Integer, Integer&gt; entry : counter.entrySet()) {
+            if (entry.getValue() == n) {
+                res.add(entry.getKey());
+            }
+        }
+        return res;
+    }
+}</code></pre>
+   </div>
+   <div class="solution" id="solution5">
+    <h3>2275. Largest Combination With Bitwise AND Greater Than Zero<a href="#question5" class="goToIndex">goToIndex</a><a href="https://leetcode.com/problems/largest-combination-with-bitwise-and-greater-than-zero/description/" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">class Solution {
+    public int largestCombination(int[] candidates) {
+        int[] bitCount = new int[32]; // Since integers are up to 2^31
+
+        for (int num : candidates) {
+            for (int i = 0; i &lt; 32; i++) {
+                if ((num &amp; (1 &lt;&lt; i)) != 0) {
+                    bitCount[i]++;
+                }
+            }
+        }
+
+        int max = 0;
+        for (int count : bitCount) {
+            max = Math.max(max, count);
+        }
+
+        return max;
+    }
+}
+</code></pre>
+   </div>
+   <div class="solution" id="solution6">
+    <h3>366. Find Leaves of Binary Tree<a href="#question6" class="goToIndex">goToIndex</a><a href="https://leetcode.ca/all/366.html" class="goToIndex" target="_blank" style="background-color: lightgreen;">link</a></h3>
+    <pre><code class="language-java">/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
+import java.util.*;
+
+class Solution {
+    public List&lt;List&lt;Integer&gt;&gt; findLeaves(TreeNode root) {
+        List&lt;List&lt;Integer&gt;&gt; result = new ArrayList&lt;&gt;();
+        dfs(root, result);
+        return result;
+    }
+
+    private int dfs(TreeNode node, List&lt;List&lt;Integer&gt;&gt; result) {
+        if (node == null) return -1; // Base case
+
+        int leftHeight = dfs(node.left, result);
+        int rightHeight = dfs(node.right, result);
+        int currHeight = Math.max(leftHeight, rightHeight) + 1;
+
+        if (result.size() &lt;= currHeight) {
+            result.add(new ArrayList&lt;&gt;());
+        }
+
+        result.get(currHeight).add(node.val);
+        return currHeight;
+    }
+}
+</code></pre>
+   </div>
+  </div>
+ </body>
+</html>

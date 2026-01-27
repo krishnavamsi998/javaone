@@ -1,0 +1,57 @@
+2. returning Object points to same original Object?
+3. Regex
+6. heapifying array, tree traversals, heap data structure
+8. Sort or find in nearly sorted
+9. bit manupulation and unique duplicate num arrays
+10. square root with precision
+11. Binary Search + (bfs, greedy, two pointer, sliding window, dp)
+12 segment tree, trie, red black tree, avl tree
+16. find m non over lapping subarrays of size k such that the maximum among these subarrays is minimized - binary search, not min in all subarrays
+19. alternating bits fibonacci series
+20. all possible subsets in problem no.260 in your sheet
+23. matrix, determinant, factorial,
+24. Geometric formulas, triangle, quadrilateral, rectangle, quadtree
+25. GCD, LCM, math in general
+26. GFG graph problems, 1 leetcode graph problem similar to TSP
+27. Trees and DP
+
+21. StringBuilder -> reverse(), deleteCharAt(), delete(startIndex, exclusiveEndIndex)
+22. reverse a string -> new StringBuilder(s).reverse().toString()
+18. TreeMap<T, K> tmap, tmap.floorEntry(), tmap.floorKey(), tmap.ceilingEntry(), tmap.ceilingKey(), entry.getKey(), entry.getValue(), the reference variable should also be treeMap and not Map
+17. Map.keySet(), map.values(), map.entrySet();
+15. Stack.push(), stack.add() both are same but use push()
+14. pq.add(), q.add(), pq.poll(), q.poll()
+13. Adding char + int won't autobox to Character. You need to do (char)('c' + a) to autobox to happen.
+7. map.keySet(), .valueSet(), .entrySet(). Map.Entry<T, V>. entry.getKey() .getValue()
+4. string.startsWith() instead of string.indexOf()
+5. int[] arr; arr.clone();
+1. map.keySet()
+x. int[][] mat = new int[][]{{a,b}, {c,d}};
+
+Similar Problems
+1. longest subarray whose sum is at most k (two pointer for both positive and negative values)
+2. shortest subarray whose sum is at least k (monotonic deque for negative containing values and two pointer for positive only values)
+3. longest/shortest subarray whose sum is exactly k (hashMap for both negative and postive values)
+4. longest sub array with at least or at most k is not solvable in linear time
+
+1. Longest Increasing subsequence (patience sort nlogn)
+2. Max Sum increasing subsequence (dp n^2) (same for max product increasing subsequence);
+3. sub array with the largest sum (kadane)
+4. sub array with the largest product (modified kadane)
+
+1. LCS, print an LCS, print all LCS
+2. Longest uncommon subsequence
+
+
+Interval problems characteristics:
+Maximum non overlapping intervals after removing overlapping intervals - sort by end
+Merge intervals - sort by start
+count platforms - separate start and end and sort
+
+1. NMeeting rooms - Remove covered intervals - sort by end
+2. Interval merging - sort by start
+3. Platforms - separate start and end and then sort
+
+
+
+
